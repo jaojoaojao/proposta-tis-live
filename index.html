@@ -26,8 +26,9 @@
   a{color:inherit}
 
   /* language toggle */
-  body:not([data-lang="en"]) .en{display:none}
-  body[data-lang="en"] .pt{display:none}
+  body[data-lang="en"] .pt,body[data-lang="en"] .es{display:none}
+  body[data-lang="es"] .pt,body[data-lang="es"] .en{display:none}
+  body:not([data-lang="en"]):not([data-lang="es"]) .en,body:not([data-lang="en"]):not([data-lang="es"]) .es{display:none}
 
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 30px}
 
@@ -366,16 +367,17 @@
   <div class="wrap">
     <div class="brand"><b>One Big Media</b><span class="x">×</span><b>TIS Studios</b></div>
     <div class="nav-links">
-      <a href="#context"><span class="pt">Contexto</span><span class="en">Context</span></a>
-      <a href="#catalog"><span class="pt">Catálogo</span><span class="en">Catalog</span></a>
+      <a href="#context"><span class="pt">Contexto</span><span class="en">Context</span><span class="es">Contexto</span></a>
+      <a href="#catalog"><span class="pt">Catálogo</span><span class="en">Catalog</span><span class="es">Catálogo</span></a>
       <a href="#ranking">Ranking</a>
-      <a href="#channels"><span class="pt">Canais</span><span class="en">Channels</span></a>
+      <a href="#channels"><span class="pt">Canais</span><span class="en">Channels</span><span class="es">Canales</span></a>
       <a href="#contentid">Content ID</a>
-      <a href="#investment"><span class="pt">Investimento</span><span class="en">Investment</span></a>
+      <a href="#investment"><span class="pt">Investimento</span><span class="en">Investment</span><span class="es">Inversión</span></a>
     </div>
     <div class="langtoggle" role="group" aria-label="Language">
       <button class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
       <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
     </div>
   </div>
 </nav>
@@ -398,26 +400,26 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <p class="eyebrow"><span class="dot-b"></span><span class="pt">Revisão de proposta</span><span class="en">Revised proposal</span><span class="sep">·</span>TIS Studios <span class="sep">·</span> <span class="pt">Julho 2026</span><span class="en">July 2026</span></p>
-      <h1 class="title"><span class="pt">Desenvolvendo IPs em um <em>cenário digital</em> no YouTube.</span><span class="en">Developing IPs in a <em>digital landscape</em> on YouTube.</span></h1>
-      <p class="lede"><span class="pt">Uma análise profunda dos <b>47 títulos e ~3.140 episódios</b> da biblioteca TIS revela uma oportunidade maior do que a proposta original: um canal dedicado ao IP mais forte, somado a canais temáticos que reúnem as demais marcas do grupo.</span><span class="en">A deep analysis of the <b>47 titles and ~3,140 episodes</b> in the TIS library reveals a bigger opportunity than the original proposal: one channel dedicated to the strongest IP, plus thematic channels that gather the group's remaining brands.</span></p>
+      <p class="eyebrow"><span class="dot-b"></span><span class="pt">Revisão de proposta</span><span class="en">Revised proposal</span><span class="es">Propuesta revisada</span><span class="sep">·</span>TIS Studios <span class="sep">·</span> <span class="pt">Julho 2026</span><span class="en">July 2026</span><span class="es">Julio 2026</span></p>
+      <h1 class="title"><span class="pt">Desenvolvendo IPs em um <em>cenário digital</em> no YouTube.</span><span class="en">Developing IPs in a <em>digital landscape</em> on YouTube.</span><span class="es">Desarrollando IPs en un <em>escenario digital</em> en YouTube.</span></h1>
+      <p class="lede"><span class="pt">Uma análise profunda dos <b>47 títulos e ~3.140 episódios</b> da biblioteca TIS revela uma oportunidade maior do que a proposta original: um canal dedicado ao IP mais forte, somado a canais temáticos que reúnem as demais marcas do grupo.</span><span class="en">A deep analysis of the <b>47 titles and ~3,140 episodes</b> in the TIS library reveals a bigger opportunity than the original proposal: one channel dedicated to the strongest IP, plus thematic channels that gather the group's remaining brands.</span><span class="es">Un análisis profundo de los <b>47 títulos y ~3.140 episodios</b> de la biblioteca TIS revela una oportunidad mayor que la propuesta original: un canal dedicado al IP más fuerte, más canales temáticos que reúnen las demás marcas del grupo.</span></p>
 
       <div class="kpis">
-        <div class="kpi"><div class="v">47</div><div class="k"><span class="pt">Títulos avaliados</span><span class="en">Titles evaluated</span></div></div>
-        <div class="kpi"><div class="v"><span class="pt">~3.140</span><span class="en">~3,140</span></div><div class="k"><span class="pt">Episódios</span><span class="en">Episodes</span></div></div>
-        <div class="kpi"><div class="v">4</div><div class="k"><span class="pt">Canais propostos</span><span class="en">Channels proposed</span></div></div>
-        <div class="kpi"><div class="v">145</div><div class="k"><span class="pt">Semanas garantidas</span><span class="en">Weeks guaranteed</span></div></div>
+        <div class="kpi"><div class="v">47</div><div class="k"><span class="pt">Títulos avaliados</span><span class="en">Titles evaluated</span><span class="es">Títulos evaluados</span></div></div>
+        <div class="kpi"><div class="v"><span class="pt">~3.140</span><span class="en">~3,140</span><span class="es">~3.140</span></div><div class="k"><span class="pt">Episódios</span><span class="en">Episodes</span><span class="es">Episodios</span></div></div>
+        <div class="kpi"><div class="v">4</div><div class="k"><span class="pt">Canais propostos</span><span class="en">Channels proposed</span><span class="es">Canales propuestos</span></div></div>
+        <div class="kpi"><div class="v">145</div><div class="k"><span class="pt">Semanas garantidas</span><span class="en">Weeks guaranteed</span><span class="es">Semanas garantizadas</span></div></div>
       </div>
 
       <div class="shift">
         <div class="shift-col before">
-          <p class="shift-label before"><span class="pt">Proposta inicial</span><span class="en">Initial proposal</span></p>
-          <p><span class="pt">Um único canal reunindo vários IPs do catálogo, um destino genérico onde as marcas competem entre si pela atenção do algoritmo.</span><span class="en">A single channel bundling several catalog IPs, a generic destination where brands compete against each other for the algorithm's attention.</span></p>
+          <p class="shift-label before"><span class="pt">Proposta inicial</span><span class="en">Initial proposal</span><span class="es">Propuesta inicial</span></p>
+          <p><span class="pt">Um único canal reunindo vários IPs do catálogo, um destino genérico onde as marcas competem entre si pela atenção do algoritmo.</span><span class="en">A single channel bundling several catalog IPs, a generic destination where brands compete against each other for the algorithm's attention.</span><span class="es">Un único canal que reúne varios IPs del catálogo, un destino genérico donde las marcas compiten entre sí por la atención del algoritmo.</span></p>
         </div>
         <div class="shift-arrow" aria-hidden="true">→</div>
         <div class="shift-col now">
-          <p class="shift-label now"><span class="pt">Recomendação após análise</span><span class="en">Recommendation after analysis</span></p>
-          <p><span class="pt"><strong>Um canal dedicado a Pandillas, Guerra y Paz</strong>, o IP mais icônico, mais <strong>3 canais temáticos</strong> que agrupam as marcas do grupo por gênero e formato.</span><span class="en"><strong>One channel dedicated to Pandillas, Guerra y Paz</strong>, the most iconic IP, plus <strong>3 thematic channels</strong> grouping the group's brands by genre and format.</span></p>
+          <p class="shift-label now"><span class="pt">Recomendação após análise</span><span class="en">Recommendation after analysis</span><span class="es">Recomendación tras el análisis</span></p>
+          <p><span class="pt"><strong>Um canal dedicado a Pandillas, Guerra y Paz</strong>, o IP mais icônico, mais <strong>3 canais temáticos</strong> que agrupam as marcas do grupo por gênero e formato.</span><span class="en"><strong>One channel dedicated to Pandillas, Guerra y Paz</strong>, the most iconic IP, plus <strong>3 thematic channels</strong> grouping the group's brands by genre and format.</span><span class="es"><strong>Un canal dedicado a Pandillas, Guerra y Paz</strong>, el IP más icónico, más <strong>3 canales temáticos</strong> que agrupan las marcas del grupo por género y formato.</span></p>
         </div>
       </div>
     </div>
@@ -426,10 +428,10 @@
   <!-- SCALE STRIP -->
   <div class="scale">
     <div class="wrap">
-      <div class="sm"><div class="v"><span data-count="26">26</span>+</div><div class="k"><span class="pt">Anos de história TIS</span><span class="en">Years of TIS history</span></div></div>
-      <div class="sm"><div class="v"><span data-count="122">122</span></div><div class="k"><span class="pt">Títulos no catálogo</span><span class="en">Titles in catalog</span></div></div>
-      <div class="sm"><div class="v"><span data-count="5000" data-sep="1">5.000</span>+</div><div class="k"><span class="pt">Horas de conteúdo</span><span class="en">Hours of content</span></div></div>
-      <div class="sm"><div class="v"><span data-count="7">7</span></div><div class="k"><span class="pt">Categorias de gênero</span><span class="en">Genre categories</span></div></div>
+      <div class="sm"><div class="v"><span data-count="26">26</span>+</div><div class="k"><span class="pt">Anos de história TIS</span><span class="en">Years of TIS history</span><span class="es">Años de historia de TIS</span></div></div>
+      <div class="sm"><div class="v"><span data-count="122">122</span></div><div class="k"><span class="pt">Títulos no catálogo</span><span class="en">Titles in catalog</span><span class="es">Títulos en el catálogo</span></div></div>
+      <div class="sm"><div class="v"><span data-count="5000" data-sep="1">5.000</span>+</div><div class="k"><span class="pt">Horas de conteúdo</span><span class="en">Hours of content</span><span class="es">Horas de contenido</span></div></div>
+      <div class="sm"><div class="v"><span data-count="7">7</span></div><div class="k"><span class="pt">Categorias de gênero</span><span class="en">Genre categories</span><span class="es">Categorías de género</span></div></div>
     </div>
   </div>
 
@@ -437,26 +439,26 @@
   <section class="operator" id="operator">
     <div class="wrap reveal">
       <div class="op-head">
-        <p class="eyebrow"><span class="dot-b"></span><span class="pt">Quem opera os canais</span><span class="en">Who operates the channels</span></p>
-        <h2 class="sec-title" style="font-size:clamp(1.5rem,3vw,2.1rem)"><span class="pt">Fazemos <em>uma coisa.</em> YouTube.</span><span class="en">We do <em>one thing.</em> YouTube.</span></h2>
+        <p class="eyebrow"><span class="dot-b"></span><span class="pt">Quem opera os canais</span><span class="en">Who operates the channels</span><span class="es">Quién opera los canales</span></p>
+        <h2 class="sec-title" style="font-size:clamp(1.5rem,3vw,2.1rem)"><span class="pt">Fazemos <em>uma coisa.</em> YouTube.</span><span class="en">We do <em>one thing.</em> YouTube.</span><span class="es">Hacemos <em>una cosa.</em> YouTube.</span></h2>
       </div>
       <div class="op-grid">
-        <div class="op-cell"><div class="v">2B+</div><div class="k"><span class="pt">Views/mês</span><span class="en">Monthly views</span></div></div>
-        <div class="op-cell"><div class="v">300+</div><div class="k"><span class="pt">Canais geridos</span><span class="en">Channels managed</span></div></div>
-        <div class="op-cell"><div class="v">800M+</div><div class="k"><span class="pt">Inscritos</span><span class="en">Subscribers</span></div></div>
-        <div class="op-cell"><div class="v">16</div><div class="k"><span class="pt">Anos parceiro YouTube</span><span class="en">Years YouTube partner</span></div></div>
-        <div class="op-cell"><div class="v">250+</div><div class="k"><span class="pt">Colaboradores</span><span class="en">Employees</span></div></div>
-        <div class="op-cell"><div class="v">400+</div><div class="k"><span class="pt">Métricas de CMS</span><span class="en">CMS data points</span></div></div>
+        <div class="op-cell"><div class="v">2B+</div><div class="k"><span class="pt">Views/mês</span><span class="en">Monthly views</span><span class="es">Views/mes</span></div></div>
+        <div class="op-cell"><div class="v">300+</div><div class="k"><span class="pt">Canais geridos</span><span class="en">Channels managed</span><span class="es">Canales gestionados</span></div></div>
+        <div class="op-cell"><div class="v">800M+</div><div class="k"><span class="pt">Inscritos</span><span class="en">Subscribers</span><span class="es">Suscriptores</span></div></div>
+        <div class="op-cell"><div class="v">16</div><div class="k"><span class="pt">Anos parceiro YouTube</span><span class="en">Years YouTube partner</span><span class="es">Años socio de YouTube</span></div></div>
+        <div class="op-cell"><div class="v">250+</div><div class="k"><span class="pt">Colaboradores</span><span class="en">Employees</span><span class="es">Colaboradores</span></div></div>
+        <div class="op-cell"><div class="v">400+</div><div class="k"><span class="pt">Métricas de CMS</span><span class="en">CMS data points</span><span class="es">Métricas de CMS</span></div></div>
       </div>
-      <p class="op-proof"><span class="pt">Operação nativa de YouTube do grupo <strong>eMotion Studios</strong>, parceira oficial com acesso a MCN e CMS. Dentro da própria família NBCUniversal, levamos o <strong>Times Brasil / CNBC</strong> de um platô de 10 mil inscritos ao <span class="g">#1 do jornalismo econômico brasileiro em 12 meses</span>, sem mudar uma linha do editorial. Também operamos o <strong>Authentic Games</strong> (maior canal de Minecraft da LATAM, 20M+ inscritos).</span><span class="en">A YouTube-native operation of the <strong>eMotion Studios</strong> group, official partner with MCN and CMS access. Inside the NBCUniversal family itself, we took <strong>Times Brasil / CNBC</strong> from a 10K-subscriber plateau to <span class="g">#1 in Brazilian business journalism in 12 months</span>, without changing a line of editorial. We also operate <strong>Authentic Games</strong> (LATAM's largest Minecraft channel, 20M+ subscribers).</span></p>
+      <p class="op-proof"><span class="pt">Operação nativa de YouTube do grupo <strong>eMotion Studios</strong>, parceira oficial com acesso a MCN e CMS. Dentro da própria família NBCUniversal, levamos o <strong>Times Brasil / CNBC</strong> de um platô de 10 mil inscritos ao <span class="g">#1 do jornalismo econômico brasileiro em 12 meses</span>, sem mudar uma linha do editorial. Também operamos o <strong>Authentic Games</strong> (maior canal de Minecraft da LATAM, 20M+ inscritos).</span><span class="en">A YouTube-native operation of the <strong>eMotion Studios</strong> group, official partner with MCN and CMS access. Inside the NBCUniversal family itself, we took <strong>Times Brasil / CNBC</strong> from a 10K-subscriber plateau to <span class="g">#1 in Brazilian business journalism in 12 months</span>, without changing a line of editorial. We also operate <strong>Authentic Games</strong> (LATAM's largest Minecraft channel, 20M+ subscribers).</span><span class="es">Operación nativa de YouTube del grupo <strong>eMotion Studios</strong>, socio oficial con acceso a MCN y CMS. Dentro de la propia familia NBCUniversal, llevamos <strong>Times Brasil / CNBC</strong> de una meseta de 10 mil suscriptores al <span class="g">#1 del periodismo económico brasileño en 12 meses</span>, sin cambiar una línea del editorial. También operamos <strong>Authentic Games</strong> (el mayor canal de Minecraft de LATAM, 20M+ suscriptores).</span></p>
     </div>
   </section>
 
   <!-- 01 CONTEXT -->
   <section class="block" id="context">
     <div class="wrap reveal">
-      <div class="sec-head"><span class="sec-num">01</span><div><h2 class="sec-title"><span class="pt">Um estúdio de 26 anos. <em>Um catálogo</em> cheio de oportunidades.</span><span class="en">A 26-year studio. <em>A catalog</em> full of opportunity.</span></h2></div></div>
-      <p class="prose"><span class="pt">A <strong>TIS Studios</strong> é um estúdio colombiano com mais de 26 anos de história, hoje distribuindo o próprio catálogo, mais de 5.000 horas e 122 títulos entre clássicos e produções recentes. A planilha enviada pela TIS traz <strong>47 títulos, ~3.140 episódios</strong>, para um projeto de canal (ou canais) de YouTube operado pela One Big Media / Wambit Media, com horizonte de mais de um ano de publicação.</span><span class="en"><strong>TIS Studios</strong> is a Colombian studio with over 26 years of history, now distributing its own catalog, more than 5,000 hours and 122 titles spanning classics and recent productions. The list shared by TIS holds <strong>47 titles, ~3,140 episodes</strong>, for a YouTube channel (or channels) project operated by One Big Media / Wambit Media, with a publishing horizon of more than a year.</span></p>
+      <div class="sec-head"><span class="sec-num">01</span><div><h2 class="sec-title"><span class="pt">Um estúdio de 26 anos. <em>Um catálogo</em> cheio de oportunidades.</span><span class="en">A 26-year studio. <em>A catalog</em> full of opportunity.</span><span class="es">Un estudio de 26 años. <em>Un catálogo</em> lleno de oportunidades.</span></h2></div></div>
+      <p class="prose"><span class="pt">A <strong>TIS Studios</strong> é um estúdio colombiano com mais de 26 anos de história, hoje distribuindo o próprio catálogo, mais de 5.000 horas e 122 títulos entre clássicos e produções recentes. A planilha enviada pela TIS traz <strong>47 títulos, ~3.140 episódios</strong>, para um projeto de canal (ou canais) de YouTube operado pela One Big Media / Wambit Media, com horizonte de mais de um ano de publicação.</span><span class="en"><strong>TIS Studios</strong> is a Colombian studio with over 26 years of history, now distributing its own catalog, more than 5,000 hours and 122 titles spanning classics and recent productions. The list shared by TIS holds <strong>47 titles, ~3,140 episodes</strong>, for a YouTube channel (or channels) project operated by One Big Media / Wambit Media, with a publishing horizon of more than a year.</span><span class="es"><strong>TIS Studios</strong> es un estudio colombiano con más de 26 años de historia, hoy distribuyendo su propio catálogo, más de 5.000 horas y 122 títulos entre clásicos y producciones recientes. La lista enviada por TIS contiene <strong>47 títulos, ~3.140 episodios</strong>, para un proyecto de canal (o canales) de YouTube operado por One Big Media / Wambit Media, con un horizonte de más de un año de publicación.</span></p>
     </div>
   </section>
 
@@ -464,40 +466,40 @@
   <section class="block" id="catalog" style="background:var(--bg2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">02</span><div>
-        <h2 class="sec-title"><span class="pt">47 títulos. <em>3.140 episódios.</em> 7 categorias.</span><span class="en">47 titles. <em>3,140 episodes.</em> 7 categories.</span></h2>
-        <p class="sec-sub"><span class="pt">Explore a biblioteca por gênero. Três blocos concentram ~85% do volume.</span><span class="en">Explore the library by genre. Three blocks concentrate ~85% of the volume.</span></p>
+        <h2 class="sec-title"><span class="pt">47 títulos. <em>3.140 episódios.</em> 7 categorias.</span><span class="en">47 titles. <em>3,140 episodes.</em> 7 categories.</span><span class="es">47 títulos. <em>3.140 episodios.</em> 7 categorías.</span></h2>
+        <p class="sec-sub"><span class="pt">Explore a biblioteca por gênero. Três blocos concentram ~85% do volume.</span><span class="en">Explore the library by genre. Three blocks concentrate ~85% of the volume.</span><span class="es">Explora la biblioteca por género. Tres bloques concentran ~85% del volumen.</span></p>
       </div></div>
 
       <div class="filters" id="catFilters">
-        <button class="cf active" data-filter="all"><span class="pt">Todos</span><span class="en">All</span></button>
-        <button class="cf" data-filter="casos"><span class="pt">Casos Reais</span><span class="en">True Cases</span></button>
-        <button class="cf" data-filter="novela"><span class="pt">Novela</span><span class="en">Telenovela</span></button>
-        <button class="cf" data-filter="drama"><span class="pt">Relacionamento</span><span class="en">Relationship</span></button>
-        <button class="cf" data-filter="accion"><span class="pt">Ação / Crime</span><span class="en">Action / Crime</span></button>
+        <button class="cf active" data-filter="all"><span class="pt">Todos</span><span class="en">All</span><span class="es">Todos</span></button>
+        <button class="cf" data-filter="casos"><span class="pt">Casos Reais</span><span class="en">True Cases</span><span class="es">Casos Reales</span></button>
+        <button class="cf" data-filter="novela"><span class="pt">Novela</span><span class="en">Telenovela</span><span class="es">Telenovela</span></button>
+        <button class="cf" data-filter="drama"><span class="pt">Relacionamento</span><span class="en">Relationship</span><span class="es">Relaciones</span></button>
+        <button class="cf" data-filter="accion"><span class="pt">Ação / Crime</span><span class="en">Action / Crime</span><span class="es">Acción / Crimen</span></button>
         <button class="cf" data-filter="paranormal">Paranormal</button>
-        <button class="cf" data-filter="culinaria"><span class="pt">Culinária</span><span class="en">Culinary</span></button>
-        <button class="cf" data-filter="comedia"><span class="pt">Comédia</span><span class="en">Comedy</span></button>
+        <button class="cf" data-filter="culinaria"><span class="pt">Culinária</span><span class="en">Culinary</span><span class="es">Cocina</span></button>
+        <button class="cf" data-filter="comedia"><span class="pt">Comédia</span><span class="en">Comedy</span><span class="es">Comedia</span></button>
       </div>
       <div class="cat-grid" id="catGrid"></div>
       <div class="cat-count" id="catCount"></div>
 
       <div style="margin-top:44px">
-        <p class="refs-title"><span class="pt">Participação por categoria (episódios)</span><span class="en">Share by category (episodes)</span></p>
+        <p class="refs-title"><span class="pt">Participação por categoria (episódios)</span><span class="en">Share by category (episodes)</span><span class="es">Participación por categoría (episodios)</span></p>
         <div class="bars" id="volbars">
-          <div class="bar-row"><div class="bar-name"><span class="pt">Casos Reais</span><span class="en">True Cases</span><small><span class="pt">unitários · 8 títulos</span><span class="en">standalone · 8 titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="100" style="background:var(--gold)"></div></div><div class="bar-val"><b>36%</b> · ~1.130</div></div>
-          <div class="bar-row"><div class="bar-name"><span class="pt">Novela / Romance</span><span class="en">Telenovela / Romance</span><small>13 <span class="pt">títulos</span><span class="en">titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="94" style="background:#e8b21f"></div></div><div class="bar-val"><b>34%</b> · ~1.065</div></div>
-          <div class="bar-row"><div class="bar-name"><span class="pt">Drama de Relacionamento</span><span class="en">Relationship Drama</span><small><span class="pt">unitários · 4 títulos</span><span class="en">standalone · 4 titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="45" style="background:#d98f2a"></div></div><div class="bar-val"><b>16%</b> · ~506</div></div>
-          <div class="bar-row"><div class="bar-name"><span class="pt">Ação / Crime</span><span class="en">Action / Crime</span><small>11 <span class="pt">títulos</span><span class="en">titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="44" style="background:#c9002b"></div></div><div class="bar-val"><b>16%</b> · ~495</div></div>
-          <div class="bar-row"><div class="bar-name"><span class="pt">Paranormal / Mistério</span><span class="en">Paranormal / Mystery</span><small>4 <span class="pt">títulos</span><span class="en">titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="9" style="background:#8b6cf0"></div></div><div class="bar-val"><b>3%</b> · ~105</div></div>
-          <div class="bar-row"><div class="bar-name"><span class="pt">Culinária / Lifestyle</span><span class="en">Culinary / Lifestyle</span><small>4 <span class="pt">títulos</span><span class="en">titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="8" style="background:#2dd4bf"></div></div><div class="bar-val"><b>3%</b> · ~91</div></div>
-          <div class="bar-row"><div class="bar-name"><span class="pt">Comédia</span><span class="en">Comedy</span><small>3 <span class="pt">títulos</span><span class="en">titles</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="3" style="background:#60a5fa"></div></div><div class="bar-val"><b>1%</b> · ~31</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Casos Reais</span><span class="en">True Cases</span><span class="es">Casos Reales</span><small><span class="pt">unitários · 8 títulos</span><span class="en">standalone · 8 titles</span><span class="es">unitarios · 8 títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="100" style="background:var(--gold)"></div></div><div class="bar-val"><b>36%</b> · ~1.130</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Novela / Romance</span><span class="en">Telenovela / Romance</span><span class="es">Telenovela / Romance</span><small>13 <span class="pt">títulos</span><span class="en">titles</span><span class="es">títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="94" style="background:#e8b21f"></div></div><div class="bar-val"><b>34%</b> · ~1.065</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Drama de Relacionamento</span><span class="en">Relationship Drama</span><span class="es">Drama de Relaciones</span><small><span class="pt">unitários · 4 títulos</span><span class="en">standalone · 4 titles</span><span class="es">unitarios · 4 títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="45" style="background:#d98f2a"></div></div><div class="bar-val"><b>16%</b> · ~506</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Ação / Crime</span><span class="en">Action / Crime</span><span class="es">Acción / Crimen</span><small>11 <span class="pt">títulos</span><span class="en">titles</span><span class="es">títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="44" style="background:#c9002b"></div></div><div class="bar-val"><b>16%</b> · ~495</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Paranormal / Mistério</span><span class="en">Paranormal / Mystery</span><span class="es">Paranormal / Misterio</span><small>4 <span class="pt">títulos</span><span class="en">titles</span><span class="es">títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="9" style="background:#8b6cf0"></div></div><div class="bar-val"><b>3%</b> · ~105</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Culinária / Lifestyle</span><span class="en">Culinary / Lifestyle</span><span class="es">Cocina / Lifestyle</span><small>4 <span class="pt">títulos</span><span class="en">titles</span><span class="es">títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="8" style="background:#2dd4bf"></div></div><div class="bar-val"><b>3%</b> · ~91</div></div>
+          <div class="bar-row"><div class="bar-name"><span class="pt">Comédia</span><span class="en">Comedy</span><span class="es">Comedia</span><small>3 <span class="pt">títulos</span><span class="en">titles</span><span class="es">títulos</span></small></div><div class="bar-track"><div class="bar-fill" data-pct="3" style="background:#60a5fa"></div></div><div class="bar-val"><b>1%</b> · ~31</div></div>
         </div>
       </div>
 
       <div class="callout gold" style="margin-top:32px">
-        <span class="tag"><span class="pt">Nota sobre IPs</span><span class="en">Note on IPs</span></span>
+        <span class="tag"><span class="pt">Nota sobre IPs</span><span class="en">Note on IPs</span><span class="es">Nota sobre IPs</span></span>
         <span class="pt">Nenhum título aparece em mais de uma categoria. Há "parentesco" entre <strong>Pandillas</strong> e <strong>Unidad Investigativa</strong> (a série nasceu como capítulo do programa), vantagem para cross-promotion entre canais. Confirmar com a TIS se <em>Pandillas "[Originales]"</em> indica temporadas fora desta planilha.</span>
-        <span class="en">No title appears in more than one category. There is a "kinship" between <strong>Pandillas</strong> and <strong>Unidad Investigativa</strong> (the series began as a segment of the show), an advantage for cross-promotion. Confirm with TIS whether <em>Pandillas "[Originales]"</em> implies seasons outside this list.</span>
+        <span class="en">No title appears in more than one category. There is a "kinship" between <strong>Pandillas</strong> and <strong>Unidad Investigativa</strong> (the series began as a segment of the show), an advantage for cross-promotion. Confirm with TIS whether <em>Pandillas "[Originales]"</em> implies seasons outside this list.</span><span class="es">Ningún título aparece en más de una categoría. Hay "parentesco" entre <strong>Pandillas</strong> y <strong>Unidad Investigativa</strong> (la serie nació como capítulo del programa), una ventaja para el cross-promotion. Confirmar con TIS si <em>Pandillas "[Originales]"</em> implica temporadas fuera de esta lista.</span>
       </div>
     </div>
   </section>
@@ -506,27 +508,27 @@
   <section class="block" id="ranking">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">03</span><div>
-        <h2 class="sec-title"><span class="pt">O algoritmo <em>ama unitário.</em></span><span class="en">The algorithm <em>loves standalone.</em></span></h2>
-        <p class="sec-sub"><span class="pt">Ranking para YouTube. O espectador entra em qualquer vídeo sem contexto, o que multiplica o alcance.</span><span class="en">YouTube ranking. Viewers enter any video without context, which multiplies reach.</span></p>
+        <h2 class="sec-title"><span class="pt">O algoritmo <em>ama unitário.</em></span><span class="en">The algorithm <em>loves standalone.</em></span><span class="es">El algoritmo <em>ama lo unitario.</em></span></h2>
+        <p class="sec-sub"><span class="pt">Ranking para YouTube. O espectador entra em qualquer vídeo sem contexto, o que multiplica o alcance.</span><span class="en">YouTube ranking. Viewers enter any video without context, which multiplies reach.</span><span class="es">Ranking para YouTube. El espectador entra en cualquier video sin contexto, lo que multiplica el alcance.</span></p>
       </div></div>
       <div class="table-scroll">
         <table>
-          <thead><tr><th class="num">#</th><th><span class="pt">Título</span><span class="en">Title</span></th><th class="num">Eps</th><th><span class="pt">Por que rankeia alto</span><span class="en">Why it ranks high</span></th></tr></thead>
+          <thead><tr><th class="num">#</th><th><span class="pt">Título</span><span class="en">Title</span><span class="es">Título</span></th><th class="num">Eps</th><th><span class="pt">Por que rankeia alto</span><span class="en">Why it ranks high</span><span class="es">Por qué rankea alto</span></th></tr></thead>
           <tbody>
-            <tr><td class="num rank">1</td><td class="ttl">Expedientes<span class="cat"><span class="pt">Casos Reais</span><span class="en">True Cases</span></span></td><td class="num">679</td><td class="why"><span class="pt">Maior volume + unitário + gênero forte</span><span class="en">Highest volume + standalone + strong genre</span></td></tr>
-            <tr><td class="num rank">2</td><td class="ttl">Pandillas, Guerra y Paz<span class="cat"><span class="pt">Ação / Crime</span><span class="en">Action / Crime</span></span></td><td class="num">435</td><td class="why"><span class="pt">IP mais icônico do catálogo</span><span class="en">Most iconic IP in the catalog</span></td></tr>
-            <tr><td class="num rank">3</td><td class="ttl">Unidad Investigativa<span class="cat"><span class="pt">Casos Reais</span><span class="en">True Cases</span></span></td><td class="num">410</td><td class="why"><span class="pt">Volume + unitário jornalístico</span><span class="en">Volume + journalistic standalone</span></td></tr>
-            <tr><td class="num rank">4</td><td class="ttl">Infieles Anónimos<span class="cat"><span class="pt">Drama Relacionamento</span><span class="en">Relationship Drama</span></span></td><td class="num">121</td><td class="why"><span class="pt">Unitário viciante, forte em Shorts</span><span class="en">Addictive standalone, strong for Shorts</span></td></tr>
-            <tr><td class="num rank">5</td><td class="ttl">Retratos de Familia<span class="cat"><span class="pt">Drama Relacionamento</span><span class="en">Relationship Drama</span></span></td><td class="num">258</td><td class="why"><span class="pt">Volume + episódios autônomos</span><span class="en">Volume + self-contained episodes</span></td></tr>
-            <tr><td class="num rank">6</td><td class="ttl">Juego Limpio<span class="cat"><span class="pt">Novela</span><span class="en">Telenovela</span></span></td><td class="num">183</td><td class="why"><span class="pt">Volume + tema futebol</span><span class="en">Volume + football theme</span></td></tr>
-            <tr><td class="num rank">7</td><td class="ttl">Q' Video<span class="cat"><span class="pt">Drama Relacionamento</span><span class="en">Relationship Drama</span></span></td><td class="num">80</td><td class="why"><span class="pt">Formato de flagrantes, clipável</span><span class="en">Caught-on-camera format, clippable</span></td></tr>
-            <tr><td class="num rank">8</td><td class="ttl">Por Amor<span class="cat"><span class="pt">Novela</span><span class="en">Telenovela</span></span></td><td class="num">146</td><td class="why"><span class="pt">Novela clássica de longa duração</span><span class="en">Classic long-running telenovela</span></td></tr>
-            <tr><td class="num rank">9</td><td class="ttl">Enigmas del Más Allá<span class="cat">Paranormal</span></td><td class="num">60</td><td class="why"><span class="pt">Alto engajamento no YT hispânico</span><span class="en">High engagement on Hispanic YouTube</span></td></tr>
-            <tr><td class="num rank">10</td><td class="ttl">El Pasado No Perdona<span class="cat"><span class="pt">Novela</span><span class="en">Telenovela</span></span></td><td class="num">125</td><td class="why"><span class="pt">Volume sólido</span><span class="en">Solid volume</span></td></tr>
+            <tr><td class="num rank">1</td><td class="ttl">Expedientes<span class="cat"><span class="pt">Casos Reais</span><span class="en">True Cases</span><span class="es">Casos Reales</span></span></td><td class="num">679</td><td class="why"><span class="pt">Maior volume + unitário + gênero forte</span><span class="en">Highest volume + standalone + strong genre</span><span class="es">Mayor volumen + unitario + género fuerte</span></td></tr>
+            <tr><td class="num rank">2</td><td class="ttl">Pandillas, Guerra y Paz<span class="cat"><span class="pt">Ação / Crime</span><span class="en">Action / Crime</span><span class="es">Acción / Crimen</span></span></td><td class="num">435</td><td class="why"><span class="pt">IP mais icônico do catálogo</span><span class="en">Most iconic IP in the catalog</span><span class="es">El IP más icónico del catálogo</span></td></tr>
+            <tr><td class="num rank">3</td><td class="ttl">Unidad Investigativa<span class="cat"><span class="pt">Casos Reais</span><span class="en">True Cases</span><span class="es">Casos Reales</span></span></td><td class="num">410</td><td class="why"><span class="pt">Volume + unitário jornalístico</span><span class="en">Volume + journalistic standalone</span><span class="es">Volumen + unitario periodístico</span></td></tr>
+            <tr><td class="num rank">4</td><td class="ttl">Infieles Anónimos<span class="cat"><span class="pt">Drama Relacionamento</span><span class="en">Relationship Drama</span><span class="es">Drama de Relaciones</span></span></td><td class="num">121</td><td class="why"><span class="pt">Unitário viciante, forte em Shorts</span><span class="en">Addictive standalone, strong for Shorts</span><span class="es">Unitario adictivo, fuerte en Shorts</span></td></tr>
+            <tr><td class="num rank">5</td><td class="ttl">Retratos de Familia<span class="cat"><span class="pt">Drama Relacionamento</span><span class="en">Relationship Drama</span><span class="es">Drama de Relaciones</span></span></td><td class="num">258</td><td class="why"><span class="pt">Volume + episódios autônomos</span><span class="en">Volume + self-contained episodes</span><span class="es">Volumen + episodios autónomos</span></td></tr>
+            <tr><td class="num rank">6</td><td class="ttl">Juego Limpio<span class="cat"><span class="pt">Novela</span><span class="en">Telenovela</span><span class="es">Telenovela</span></span></td><td class="num">183</td><td class="why"><span class="pt">Volume + tema futebol</span><span class="en">Volume + football theme</span><span class="es">Volumen + tema fútbol</span></td></tr>
+            <tr><td class="num rank">7</td><td class="ttl">Q' Video<span class="cat"><span class="pt">Drama Relacionamento</span><span class="en">Relationship Drama</span><span class="es">Drama de Relaciones</span></span></td><td class="num">80</td><td class="why"><span class="pt">Formato de flagrantes, clipável</span><span class="en">Caught-on-camera format, clippable</span><span class="es">Formato de cámara oculta, clipeable</span></td></tr>
+            <tr><td class="num rank">8</td><td class="ttl">Por Amor<span class="cat"><span class="pt">Novela</span><span class="en">Telenovela</span><span class="es">Telenovela</span></span></td><td class="num">146</td><td class="why"><span class="pt">Novela clássica de longa duração</span><span class="en">Classic long-running telenovela</span><span class="es">Telenovela clásica de larga duración</span></td></tr>
+            <tr><td class="num rank">9</td><td class="ttl">Enigmas del Más Allá<span class="cat">Paranormal</span></td><td class="num">60</td><td class="why"><span class="pt">Alto engajamento no YT hispânico</span><span class="en">High engagement on Hispanic YouTube</span><span class="es">Alto engagement en el YouTube hispano</span></td></tr>
+            <tr><td class="num rank">10</td><td class="ttl">El Pasado No Perdona<span class="cat"><span class="pt">Novela</span><span class="en">Telenovela</span><span class="es">Telenovela</span></span></td><td class="num">125</td><td class="why"><span class="pt">Volume sólido</span><span class="en">Solid volume</span><span class="es">Volumen sólido</span></td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note"><span class="pt">Score (0–10) = Volume (35%) + Força do IP (25%) + Aderência do gênero ao YouTube LatAm (25%) + Autonomia do episódio (15%). Ranking completo dos 47 títulos na planilha de trabalho.</span><span class="en">Score (0–10) = Volume (35%) + IP strength (25%) + Genre fit for LatAm YouTube (25%) + Episode standalone-ness (15%). Full 47-title ranking in the working spreadsheet.</span></p>
+      <p class="note"><span class="pt">Score (0–10) = Volume (35%) + Força do IP (25%) + Aderência do gênero ao YouTube LatAm (25%) + Autonomia do episódio (15%). Ranking completo dos 47 títulos na planilha de trabalho.</span><span class="en">Score (0–10) = Volume (35%) + IP strength (25%) + Genre fit for LatAm YouTube (25%) + Episode standalone-ness (15%). Full 47-title ranking in the working spreadsheet.</span><span class="es">Score (0–10) = Volumen (35%) + Fuerza del IP (25%) + Adherencia del género al YouTube LatAm (25%) + Autonomía del episodio (15%). Ranking completo de los 47 títulos en la planilla de trabajo.</span></p>
     </div>
   </section>
 
@@ -534,34 +536,34 @@
   <section class="block" id="channels" style="background:var(--bg2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">04</span><div>
-        <h2 class="sec-title"><span class="pt">3 canais. <em>+1 opcional.</em> Uma arquitetura.</span><span class="en">3 channels. <em>+1 optional.</em> One architecture.</span></h2>
-        <p class="sec-sub"><span class="pt">Em vez de um canal único, marcas agrupadas por gênero e formato.</span><span class="en">Instead of a single channel, brands grouped by genre and format.</span></p>
+        <h2 class="sec-title"><span class="pt">3 canais. <em>+1 opcional.</em> Uma arquitetura.</span><span class="en">3 channels. <em>+1 optional.</em> One architecture.</span><span class="es">3 canales. <em>+1 opcional.</em> Una arquitectura.</span></h2>
+        <p class="sec-sub"><span class="pt">Em vez de um canal único, marcas agrupadas por gênero e formato.</span><span class="en">Instead of a single channel, brands grouped by genre and format.</span><span class="es">En lugar de un único canal, marcas agrupadas por género y formato.</span></p>
       </div></div>
       <div class="channels">
         <div class="chan flagship">
-          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 1 · dedicado</span><span class="en">Channel 1 · dedicated</span></div><h3 class="chan-name">Pandillas, Guerra y Paz</h3></div><span class="chan-badge"><span class="pt">Mês 0</span><span class="en">Month 0</span></span></div>
-          <p class="chan-desc"><span class="pt">Canal mono-IP com a marca mais forte do catálogo, o modelo "canal de uma novela só". Episódios completos + clipes + Shorts de cenas icônicas. A nostalgia colombiana tem público comprovado, e a própria TIS já publica trailers da série.</span><span class="en">Single-IP channel built on the catalog's strongest brand, the "one-show channel" model. Full episodes + clips + Shorts of iconic scenes. Colombian nostalgia has a proven audience, and TIS already publishes trailers.</span></p>
-          <div class="chan-meta"><div><div class="v">435</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span></div></div><div><div class="v">145</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span></div></div></div>
+          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 1 · dedicado</span><span class="en">Channel 1 · dedicated</span><span class="es">Canal 1 · dedicado</span></div><h3 class="chan-name">Pandillas, Guerra y Paz</h3></div><span class="chan-badge"><span class="pt">Mês 0</span><span class="en">Month 0</span><span class="es">Mes 0</span></span></div>
+          <p class="chan-desc"><span class="pt">Canal mono-IP com a marca mais forte do catálogo, o modelo "canal de uma novela só". Episódios completos + clipes + Shorts de cenas icônicas. A nostalgia colombiana tem público comprovado, e a própria TIS já publica trailers da série.</span><span class="en">Single-IP channel built on the catalog's strongest brand, the "one-show channel" model. Full episodes + clips + Shorts of iconic scenes. Colombian nostalgia has a proven audience, and TIS already publishes trailers.</span><span class="es">Canal mono-IP construido sobre la marca más fuerte del catálogo, el modelo "canal de una sola novela". Episodios completos + clips + Shorts de escenas icónicas. La nostalgia colombiana tiene público comprobado, y la propia TIS ya publica tráilers.</span></p>
+          <div class="chan-meta"><div><div class="v">435</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span><span class="es">episodios</span></div></div><div><div class="v">145</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span><span class="es">semanas</span></div></div></div>
         </div>
         <div class="chan">
-          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 2 · temático</span><span class="en">Channel 2 · thematic</span></div><h3 class="chan-name"><span class="pt">Casos Reais / Crime</span><span class="en">True Cases / Crime</span></h3></div><span class="chan-badge"><span class="pt">Mês 3</span><span class="en">Month 3</span></span></div>
-          <p class="chan-desc"><span class="pt">Expedientes + Unidad Investigativa + minisséries de crime + especiais: <strong>~1.200 episódios autônomos</strong>, o formato ideal para o algoritmo.</span><span class="en">Expedientes + Unidad Investigativa + crime miniseries + specials: <strong>~1,200 self-contained episodes</strong>, the ideal format for the algorithm.</span></p>
-          <div class="chan-meta"><div><div class="v">~1.200</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span></div></div><div><div class="v">171</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span></div></div></div>
+          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 2 · temático</span><span class="en">Channel 2 · thematic</span><span class="es">Canal 2 · temático</span></div><h3 class="chan-name"><span class="pt">Casos Reais / Crime</span><span class="en">True Cases / Crime</span><span class="es">Casos Reales / Crimen</span></h3></div><span class="chan-badge"><span class="pt">Mês 3</span><span class="en">Month 3</span><span class="es">Mes 3</span></span></div>
+          <p class="chan-desc"><span class="pt">Expedientes + Unidad Investigativa + minisséries de crime + especiais: <strong>~1.200 episódios autônomos</strong>, o formato ideal para o algoritmo.</span><span class="en">Expedientes + Unidad Investigativa + crime miniseries + specials: <strong>~1,200 self-contained episodes</strong>, the ideal format for the algorithm.</span><span class="es">Expedientes + Unidad Investigativa + miniseries de crimen + especiales: <strong>~1.200 episodios autónomos</strong>, el formato ideal para el algoritmo.</span></p>
+          <div class="chan-meta"><div><div class="v">~1.200</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span><span class="es">episodios</span></div></div><div><div class="v">171</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span><span class="es">semanas</span></div></div></div>
         </div>
         <div class="chan">
-          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 3 · temático</span><span class="en">Channel 3 · thematic</span></div><h3 class="chan-name"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas & Dramas</span></h3></div><span class="chan-badge"><span class="pt">Mês 6</span><span class="en">Month 6</span></span></div>
-          <p class="chan-desc"><span class="pt">Novelas serializadas (retenção/maratona) + unitários de relacionamento (Infieles Anónimos, Q'Video, Retratos) que alimentam Shorts virais: <strong>~1.450 episódios</strong>.</span><span class="en">Serialized telenovelas (retention/binge) + relationship standalones (Infieles Anónimos, Q'Video, Retratos) that feed viral Shorts: <strong>~1,450 episodes</strong>.</span></p>
-          <div class="chan-meta"><div><div class="v">~1.450</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span></div></div><div><div class="v">207</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span></div></div></div>
+          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 3 · temático</span><span class="en">Channel 3 · thematic</span><span class="es">Canal 3 · temático</span></div><h3 class="chan-name"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas & Dramas</span><span class="es">Telenovelas & Dramas</span></h3></div><span class="chan-badge"><span class="pt">Mês 6</span><span class="en">Month 6</span><span class="es">Mes 6</span></span></div>
+          <p class="chan-desc"><span class="pt">Novelas serializadas (retenção/maratona) + unitários de relacionamento (Infieles Anónimos, Q'Video, Retratos) que alimentam Shorts virais: <strong>~1.450 episódios</strong>.</span><span class="en">Serialized telenovelas (retention/binge) + relationship standalones (Infieles Anónimos, Q'Video, Retratos) that feed viral Shorts: <strong>~1,450 episodes</strong>.</span><span class="es">Telenovelas serializadas (retención/maratón) + unitarios de relaciones (Infieles Anónimos, Q'Video, Retratos) que alimentan Shorts virales: <strong>~1.450 episodios</strong>.</span></p>
+          <div class="chan-meta"><div><div class="v">~1.450</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span><span class="es">episodios</span></div></div><div><div class="v">207</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span><span class="es">semanas</span></div></div></div>
         </div>
         <div class="chan optional">
-          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 4 · opcional</span><span class="en">Channel 4 · optional</span></div><h3 class="chan-name"><span class="pt">Mistério & Paranormal</span><span class="en">Mystery & Paranormal</span></h3></div><span class="chan-badge"><span class="pt">Mês 9</span><span class="en">Month 9</span></span></div>
-          <p class="chan-desc"><span class="pt">Nicho de alto engajamento, mas catálogo fino (~105 eps). Começar como <strong>playlist dentro do Canal 2</strong> e só desmembrar se a audiência validar.</span><span class="en">High-engagement niche, but a thin catalog (~105 eps). Start as a <strong>playlist inside Channel 2</strong> and only spin it off if the audience validates it.</span></p>
-          <div class="chan-meta"><div><div class="v">105</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span></div></div><div><div class="v">52</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span></div></div></div>
+          <div class="chan-top"><div><div class="chan-kicker"><span class="pt">Canal 4 · opcional</span><span class="en">Channel 4 · optional</span><span class="es">Canal 4 · opcional</span></div><h3 class="chan-name"><span class="pt">Mistério & Paranormal</span><span class="en">Mystery & Paranormal</span><span class="es">Misterio & Paranormal</span></h3></div><span class="chan-badge"><span class="pt">Mês 9</span><span class="en">Month 9</span><span class="es">Mes 9</span></span></div>
+          <p class="chan-desc"><span class="pt">Nicho de alto engajamento, mas catálogo fino (~105 eps). Começar como <strong>playlist dentro do Canal 2</strong> e só desmembrar se a audiência validar.</span><span class="en">High-engagement niche, but a thin catalog (~105 eps). Start as a <strong>playlist inside Channel 2</strong> and only spin it off if the audience validates it.</span><span class="es">Nicho de alto engagement, pero catálogo delgado (~105 eps). Empezar como <strong>playlist dentro del Canal 2</strong> y solo desmembrar si la audiencia lo valida.</span></p>
+          <div class="chan-meta"><div><div class="v">105</div><div class="k"><span class="pt">episódios</span><span class="en">episodes</span><span class="es">episodios</span></div></div><div><div class="v">52</div><div class="k"><span class="pt">semanas</span><span class="en">weeks</span><span class="es">semanas</span></div></div></div>
         </div>
       </div>
-      <div class="callout gold"><span class="tag"><span class="pt">Capacidade × ritmo</span><span class="en">Capacity × pace</span></span><span class="pt">Temos plena capacidade de <strong>iniciar os quatro canais simultaneamente</strong>. Mas entendemos que essa operação representa uma grande revolução para a TIS, por isso propomos um <strong>início em etapas</strong>, um canal a cada 3 meses, para a empresa absorver o ritmo com segurança antes de escalar.</span><span class="en">We're fully capable of <strong>launching all four channels simultaneously</strong>. But we understand this operation is a major transformation for TIS, so we propose a <strong>staged start</strong>, one channel every 3 months, so the company can absorb the rhythm safely before scaling.</span></div>
+      <div class="callout gold"><span class="tag"><span class="pt">Capacidade × ritmo</span><span class="en">Capacity × pace</span><span class="es">Capacidad × ritmo</span></span><span class="pt">Temos plena capacidade de <strong>iniciar os quatro canais simultaneamente</strong>. Mas entendemos que essa operação representa uma grande revolução para a TIS, por isso propomos um <strong>início em etapas</strong>, um canal a cada 3 meses, para a empresa absorver o ritmo com segurança antes de escalar.</span><span class="en">We're fully capable of <strong>launching all four channels simultaneously</strong>. But we understand this operation is a major transformation for TIS, so we propose a <strong>staged start</strong>, one channel every 3 months, so the company can absorb the rhythm safely before scaling.</span><span class="es">Tenemos plena capacidad de <strong>lanzar los cuatro canales simultáneamente</strong>. Pero entendemos que esta operación representa una gran transformación para TIS, por eso proponemos un <strong>inicio por etapas</strong>, un canal cada 3 meses, para que la empresa absorba el ritmo con seguridad antes de escalar.</span></div>
 
-      <div class="callout"><span class="tag"><span class="pt">Fora do escopo de canal próprio</span><span class="en">Not for a standalone channel</span></span><span class="pt"><strong>Comédia</strong> (31 eps) e <strong>Culinária</strong> (91 eps), volume insuficiente para cadência sustentada. Usar como playlists sazonais ou negociar fora do escopo (ex.: FAST channels).</span><span class="en"><strong>Comedy</strong> (31 eps) and <strong>Culinary</strong> (91 eps), insufficient volume for a sustained cadence. Use as seasonal playlists or negotiate outside scope (e.g. FAST channels).</span></div>
+      <div class="callout"><span class="tag"><span class="pt">Fora do escopo de canal próprio</span><span class="en">Not for a standalone channel</span><span class="es">No recomendado como canal propio</span></span><span class="pt"><strong>Comédia</strong> (31 eps) e <strong>Culinária</strong> (91 eps), volume insuficiente para cadência sustentada. Usar como playlists sazonais ou negociar fora do escopo (ex.: FAST channels).</span><span class="en"><strong>Comedy</strong> (31 eps) and <strong>Culinary</strong> (91 eps), insufficient volume for a sustained cadence. Use as seasonal playlists or negotiate outside scope (e.g. FAST channels).</span><span class="es"><strong>Comedia</strong> (31 eps) y <strong>Cocina</strong> (91 eps), volumen insuficiente para una cadencia sostenida. Usar como playlists de temporada o negociar fuera del alcance (ej.: FAST channels).</span></div>
     </div>
   </section>
 
@@ -569,26 +571,26 @@
   <section class="block" id="rollout">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">05</span><div>
-        <h2 class="sec-title"><span class="pt">Um canal <em>a cada 3 meses.</em></span><span class="en">One channel <em>every 3 months.</em></span></h2>
-        <p class="sec-sub"><span class="pt">Os canais não começam juntos. A TIS absorve o ritmo de evolução da operação antes de escalar. Clique em cada fase.</span><span class="en">The channels don't start together. TIS absorbs the operation's rhythm before scaling. Click each phase.</span></p>
+        <h2 class="sec-title"><span class="pt">Um canal <em>a cada 3 meses.</em></span><span class="en">One channel <em>every 3 months.</em></span><span class="es">Un canal <em>cada 3 meses.</em></span></h2>
+        <p class="sec-sub"><span class="pt">Os canais não começam juntos. A TIS absorve o ritmo de evolução da operação antes de escalar. Clique em cada fase.</span><span class="en">The channels don't start together. TIS absorbs the operation's rhythm before scaling. Click each phase.</span><span class="es">Los canales no empiezan juntos. TIS absorbe el ritmo de la operación antes de escalar. Haz clic en cada fase.</span></p>
       </div></div>
       <div class="timeline" id="timeline">
         <div class="tl-line"></div><div class="tl-fill" id="tlFill"></div>
         <div class="phase active" data-phase="0"><div class="phase-dot"></div><div class="ph-card">
-          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 0</span><span class="en">Month 0</span></span><span class="ph-name">Pandillas, Guerra y Paz</span></div>
-          <div class="ph-detail"><span class="pt">Canal âncora, lançado primeiro. A marca mais forte estabelece a operação e valida a cadência antes de qualquer expansão.</span><span class="en">Anchor channel, launched first. The strongest brand establishes the operation and validates the cadence before any expansion.</span></div>
+          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 0</span><span class="en">Month 0</span><span class="es">Mes 0</span></span><span class="ph-name">Pandillas, Guerra y Paz</span></div>
+          <div class="ph-detail"><span class="pt">Canal âncora, lançado primeiro. A marca mais forte estabelece a operação e valida a cadência antes de qualquer expansão.</span><span class="en">Anchor channel, launched first. The strongest brand establishes the operation and validates the cadence before any expansion.</span><span class="es">Canal ancla, lanzado primero. La marca más fuerte establece la operación y valida la cadencia antes de cualquier expansión.</span></div>
         </div></div>
         <div class="phase" data-phase="1"><div class="phase-dot"></div><div class="ph-card">
-          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 3</span><span class="en">Month 3</span></span><span class="ph-name"><span class="pt">Casos Reais / Crime</span><span class="en">True Cases / Crime</span></span></div>
-          <div class="ph-detail"><span class="pt">Segundo canal entra em operação. ~1.200 episódios autônomos alimentam o ritmo diário sem depender de novas entregas da TIS.</span><span class="en">Second channel goes live. ~1,200 self-contained episodes fuel a daily cadence without needing new TIS deliveries.</span></div>
+          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 3</span><span class="en">Month 3</span><span class="es">Mes 3</span></span><span class="ph-name"><span class="pt">Casos Reais / Crime</span><span class="en">True Cases / Crime</span><span class="es">Casos Reales / Crimen</span></span></div>
+          <div class="ph-detail"><span class="pt">Segundo canal entra em operação. ~1.200 episódios autônomos alimentam o ritmo diário sem depender de novas entregas da TIS.</span><span class="en">Second channel goes live. ~1,200 self-contained episodes fuel a daily cadence without needing new TIS deliveries.</span><span class="es">Segundo canal en operación. ~1.200 episodios autónomos alimentan una cadencia diaria sin depender de nuevas entregas de TIS.</span></div>
         </div></div>
         <div class="phase" data-phase="2"><div class="phase-dot"></div><div class="ph-card">
-          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 6</span><span class="en">Month 6</span></span><span class="ph-name"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas & Dramas</span></span></div>
-          <div class="ph-detail"><span class="pt">Terceiro canal. Novelas para retenção/maratona somadas a unitários de relacionamento que geram Shorts virais.</span><span class="en">Third channel. Telenovelas for retention/binge plus relationship standalones that generate viral Shorts.</span></div>
+          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 6</span><span class="en">Month 6</span><span class="es">Mes 6</span></span><span class="ph-name"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas & Dramas</span><span class="es">Telenovelas & Dramas</span></span></div>
+          <div class="ph-detail"><span class="pt">Terceiro canal. Novelas para retenção/maratona somadas a unitários de relacionamento que geram Shorts virais.</span><span class="en">Third channel. Telenovelas for retention/binge plus relationship standalones that generate viral Shorts.</span><span class="es">Tercer canal. Telenovelas para retención/maratón más unitarios de relaciones que generan Shorts virales.</span></div>
         </div></div>
         <div class="phase" data-phase="3"><div class="phase-dot"></div><div class="ph-card">
-          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 9</span><span class="en">Month 9</span></span><span class="ph-name"><span class="pt">Mistério & Paranormal</span><span class="en">Mystery & Paranormal</span></span></div>
-          <div class="ph-detail"><span class="pt">Quarto canal, inicia validando como playlist dentro do Canal 2 e só se torna canal próprio se a audiência confirmar o nicho.</span><span class="en">Fourth channel, starts by validating as a playlist inside Channel 2 and only becomes its own channel if the audience confirms the niche.</span></div>
+          <div class="ph-top"><span class="ph-month"><span class="pt">Mês 9</span><span class="en">Month 9</span><span class="es">Mes 9</span></span><span class="ph-name"><span class="pt">Mistério & Paranormal</span><span class="en">Mystery & Paranormal</span><span class="es">Misterio & Paranormal</span></span></div>
+          <div class="ph-detail"><span class="pt">Quarto canal, inicia validando como playlist dentro do Canal 2 e só se torna canal próprio se a audiência confirmar o nicho.</span><span class="en">Fourth channel, starts by validating as a playlist inside Channel 2 and only becomes its own channel if the audience confirms the niche.</span><span class="es">Cuarto canal, empieza validando como playlist dentro del Canal 2 y solo se vuelve canal propio si la audiencia confirma el nicho.</span></div>
         </div></div>
       </div>
     </div>
@@ -598,48 +600,48 @@
   <section class="block" id="cadence" style="background:var(--bg2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">06</span><div>
-        <h2 class="sec-title"><span class="pt">145 semanas. <em>Calendário fechado.</em></span><span class="en">145 weeks. <em>Calendar locked.</em></span></h2>
-        <p class="sec-sub"><span class="pt">Cruzamento com o plano de publicação Wambit Media.</span><span class="en">Cross-referenced with the Wambit Media publishing plan.</span></p>
+        <h2 class="sec-title"><span class="pt">145 semanas. <em>Calendário fechado.</em></span><span class="en">145 weeks. <em>Calendar locked.</em></span><span class="es">145 semanas. <em>Calendario cerrado.</em></span></h2>
+        <p class="sec-sub"><span class="pt">Cruzamento com o plano de publicação Wambit Media.</span><span class="en">Cross-referenced with the Wambit Media publishing plan.</span><span class="es">Cruce con el plan de publicación de Wambit Media.</span></p>
       </div></div>
       <div class="horizon">
-        <div class="big">145<small><span class="pt">semanas garantidas</span><span class="en">weeks guaranteed</span></small></div>
-        <div class="txt"><span class="pt"><strong>~2,8 anos</strong> de calendário editorial fechado só com os 3 canais principais, antes de precisar de conteúdo novo da TIS. É o argumento central de compromisso de longo prazo da proposta.</span><span class="en"><strong>~2.8 years</strong> of locked editorial calendar with just the 3 main channels, before needing new content from TIS. This is the proposal's central long-term commitment argument.</span></div>
+        <div class="big">145<small><span class="pt">semanas garantidas</span><span class="en">weeks guaranteed</span><span class="es">semanas garantizadas</span></small></div>
+        <div class="txt"><span class="pt"><strong>~2,8 anos</strong> de calendário editorial fechado só com os 3 canais principais, antes de precisar de conteúdo novo da TIS. É o argumento central de compromisso de longo prazo da proposta.</span><span class="en"><strong>~2.8 years</strong> of locked editorial calendar with just the 3 main channels, before needing new content from TIS. This is the proposal's central long-term commitment argument.</span><span class="es"><strong>~2,8 años</strong> de calendario editorial cerrado solo con los 3 canales principales, antes de necesitar contenido nuevo de TIS. Es el argumento central de compromiso a largo plazo de la propuesta.</span></div>
       </div>
       <div class="grid-2">
         <div>
-          <p class="refs-title"><span class="pt">Plano de publicação</span><span class="en">Publishing plan</span></p>
+          <p class="refs-title"><span class="pt">Plano de publicação</span><span class="en">Publishing plan</span><span class="es">Plan de publicación</span></p>
           <div class="table-scroll"><table>
-            <thead><tr><th><span class="pt">Canal</span><span class="en">Channel</span></th><th class="num"><span class="pt">Longos</span><span class="en">Long</span></th><th class="num">Shorts</th></tr></thead>
+            <thead><tr><th><span class="pt">Canal</span><span class="en">Channel</span><span class="es">Canal</span></th><th class="num"><span class="pt">Longos</span><span class="en">Long</span><span class="es">Largos</span></th><th class="num">Shorts</th></tr></thead>
             <tbody>
-              <tr><td class="ttl">Pandillas</td><td class="num"><span class="pt">3/sem</span><span class="en">3/wk</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span></td></tr>
-              <tr><td class="ttl"><span class="pt">Casos Reais</span><span class="en">True Cases</span></td><td class="num"><span class="pt">1/dia</span><span class="en">1/day</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span></td></tr>
-              <tr><td class="ttl"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas</span></td><td class="num"><span class="pt">1/dia</span><span class="en">1/day</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span></td></tr>
-              <tr><td class="ttl">Paranormal</td><td class="num"><span class="pt">2/sem</span><span class="en">2/wk</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span></td></tr>
+              <tr><td class="ttl">Pandillas</td><td class="num"><span class="pt">3/sem</span><span class="en">3/wk</span><span class="es">3/sem</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span><span class="es">3/día</span></td></tr>
+              <tr><td class="ttl"><span class="pt">Casos Reais</span><span class="en">True Cases</span><span class="es">Casos Reales</span></td><td class="num"><span class="pt">1/dia</span><span class="en">1/day</span><span class="es">1/día</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span><span class="es">3/día</span></td></tr>
+              <tr><td class="ttl"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas</span><span class="es">Telenovelas</span></td><td class="num"><span class="pt">1/dia</span><span class="en">1/day</span><span class="es">1/día</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span><span class="es">3/día</span></td></tr>
+              <tr><td class="ttl">Paranormal</td><td class="num"><span class="pt">2/sem</span><span class="en">2/wk</span><span class="es">2/sem</span></td><td class="num"><span class="pt">3/dia</span><span class="en">3/day</span><span class="es">3/día</span></td></tr>
             </tbody>
           </table></div>
-          <p class="note"><span class="pt">Shorts são cortes derivados dos longos publicados.</span><span class="en">Shorts are cuts derived from the published long videos.</span></p>
+          <p class="note"><span class="pt">Shorts são cortes derivados dos longos publicados.</span><span class="en">Shorts are cuts derived from the published long videos.</span><span class="es">Los Shorts son cortes derivados de los videos largos publicados.</span></p>
         </div>
         <div>
-          <p class="refs-title"><span class="pt">Semanas de planejamento por canal</span><span class="en">Planning weeks per channel</span></p>
+          <p class="refs-title"><span class="pt">Semanas de planejamento por canal</span><span class="en">Planning weeks per channel</span><span class="es">Semanas de planificación por canal</span></p>
           <div class="table-scroll"><table>
-            <thead><tr><th><span class="pt">Canal</span><span class="en">Channel</span></th><th class="num">Eps</th><th class="num"><span class="pt">Semanas</span><span class="en">Weeks</span></th><th class="num">≈</th></tr></thead>
+            <thead><tr><th><span class="pt">Canal</span><span class="en">Channel</span><span class="es">Canal</span></th><th class="num">Eps</th><th class="num"><span class="pt">Semanas</span><span class="en">Weeks</span><span class="es">Semanas</span></th><th class="num">≈</th></tr></thead>
             <tbody>
-              <tr><td class="ttl">Pandillas</td><td class="num">435</td><td class="num"><b style="color:var(--gold)">145</b></td><td class="num"><span class="pt">2,8 a</span><span class="en">2.8 y</span></td></tr>
-              <tr><td class="ttl"><span class="pt">Casos Reais</span><span class="en">True Cases</span></td><td class="num">~1.200</td><td class="num"><b style="color:var(--gold)">171</b></td><td class="num"><span class="pt">3,3 a</span><span class="en">3.3 y</span></td></tr>
-              <tr><td class="ttl"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas</span></td><td class="num">~1.450</td><td class="num"><b style="color:var(--gold)">207</b></td><td class="num"><span class="pt">4,0 a</span><span class="en">4.0 y</span></td></tr>
-              <tr><td class="ttl">Paranormal</td><td class="num">105</td><td class="num">52</td><td class="num"><span class="pt">~1 a</span><span class="en">~1 y</span></td></tr>
+              <tr><td class="ttl">Pandillas</td><td class="num">435</td><td class="num"><b style="color:var(--gold)">145</b></td><td class="num"><span class="pt">2,8 a</span><span class="en">2.8 y</span><span class="es">2,8 a</span></td></tr>
+              <tr><td class="ttl"><span class="pt">Casos Reais</span><span class="en">True Cases</span><span class="es">Casos Reales</span></td><td class="num">~1.200</td><td class="num"><b style="color:var(--gold)">171</b></td><td class="num"><span class="pt">3,3 a</span><span class="en">3.3 y</span><span class="es">3,3 a</span></td></tr>
+              <tr><td class="ttl"><span class="pt">Novelas & Dramas</span><span class="en">Telenovelas</span><span class="es">Telenovelas</span></td><td class="num">~1.450</td><td class="num"><b style="color:var(--gold)">207</b></td><td class="num"><span class="pt">4,0 a</span><span class="en">4.0 y</span><span class="es">4,0 a</span></td></tr>
+              <tr><td class="ttl">Paranormal</td><td class="num">105</td><td class="num">52</td><td class="num"><span class="pt">~1 a</span><span class="en">~1 y</span><span class="es">~1 a</span></td></tr>
             </tbody>
           </table></div>
-          <p class="note"><span class="pt">O plano com os 4 canais fica limitado a 52 semanas pelo Canal 4, daí mantê-lo como playlist no início.</span><span class="en">The 4-channel plan is capped at 52 weeks by Channel 4, hence keeping it as a playlist at first.</span></p>
+          <p class="note"><span class="pt">O plano com os 4 canais fica limitado a 52 semanas pelo Canal 4, daí mantê-lo como playlist no início.</span><span class="en">The 4-channel plan is capped at 52 weeks by Channel 4, hence keeping it as a playlist at first.</span><span class="es">El plan con los 4 canales queda limitado a 52 semanas por el Canal 4, de ahí mantenerlo como playlist al inicio.</span></p>
         </div>
       </div>
-      <p class="refs-title" style="margin-top:40px"><span class="pt">Carga operacional consolidada (4 canais)</span><span class="en">Consolidated operational load (4 channels)</span></p>
+      <p class="refs-title" style="margin-top:40px"><span class="pt">Carga operacional consolidada (4 canais)</span><span class="en">Consolidated operational load (4 channels)</span><span class="es">Carga operativa consolidada (4 canales)</span></p>
       <div class="load">
-        <div class="cell"><div class="v">19</div><div class="k"><span class="pt">longos / semana</span><span class="en">long / week</span></div><div class="sub"><span class="pt">~82 / mês</span><span class="en">~82 / month</span></div></div>
-        <div class="cell"><div class="v">84</div><div class="k">Shorts / <span class="pt">semana</span><span class="en">week</span></div><div class="sub"><span class="pt">~360 / mês</span><span class="en">~360 / month</span></div></div>
-        <div class="cell"><div class="v">~103</div><div class="k"><span class="pt">peças / semana</span><span class="en">pieces / week</span></div><div class="sub"><span class="pt">total consolidado</span><span class="en">consolidated total</span></div></div>
+        <div class="cell"><div class="v">19</div><div class="k"><span class="pt">longos / semana</span><span class="en">long / week</span><span class="es">largos / semana</span></div><div class="sub"><span class="pt">~82 / mês</span><span class="en">~82 / month</span><span class="es">~82 / mes</span></div></div>
+        <div class="cell"><div class="v">84</div><div class="k">Shorts / <span class="pt">semana</span><span class="en">week</span><span class="es">semana</span></div><div class="sub"><span class="pt">~360 / mês</span><span class="en">~360 / month</span><span class="es">~360 / mes</span></div></div>
+        <div class="cell"><div class="v">~103</div><div class="k"><span class="pt">peças / semana</span><span class="en">pieces / week</span><span class="es">piezas / semana</span></div><div class="sub"><span class="pt">total consolidado</span><span class="en">consolidated total</span><span class="es">total consolidado</span></div></div>
       </div>
-      <div class="callout" style="margin-top:24px"><span class="tag"><span class="pt">Alerta operacional</span><span class="en">Operational flag</span></span><span class="pt">Volume significativamente maior que outros projetos em avaliação. Dimensionar quanto a equipe de clipagem/upload absorve <strong>antes de fechar a proposta</strong>, ~360 Shorts/mês, mesmo com IA, exigem pessoa(s) dedicada(s). Premissa a validar: 3–7 cortes por episódio conforme o canal.</span><span class="en">Significantly higher volume than other projects under evaluation. Size how much the clipping/upload team can absorb <strong>before closing the proposal</strong>, ~360 Shorts/month, even with AI, require dedicated staff. Assumption to validate: 3–7 cuts per episode depending on the channel.</span></div>
+      <div class="callout" style="margin-top:24px"><span class="tag"><span class="pt">Alerta operacional</span><span class="en">Operational flag</span><span class="es">Alerta operativa</span></span><span class="pt">Volume significativamente maior que outros projetos em avaliação. Dimensionar quanto a equipe de clipagem/upload absorve <strong>antes de fechar a proposta</strong>, ~360 Shorts/mês, mesmo com IA, exigem pessoa(s) dedicada(s). Premissa a validar: 3–7 cortes por episódio conforme o canal.</span><span class="en">Significantly higher volume than other projects under evaluation. Size how much the clipping/upload team can absorb <strong>before closing the proposal</strong>, ~360 Shorts/month, even with AI, require dedicated staff. Assumption to validate: 3–7 cuts per episode depending on the channel.</span><span class="es">Volumen significativamente mayor que otros proyectos en evaluación. Dimensionar cuánto absorbe el equipo de clipping/upload <strong>antes de cerrar la propuesta</strong>, ~360 Shorts/mes, incluso con IA, exigen persona(s) dedicada(s). Premisa a validar: 3–7 cortes por episodio según el canal.</span></div>
     </div>
   </section>
 
@@ -647,34 +649,34 @@
   <section class="block" id="contentid">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">07</span><div>
-        <h2 class="sec-title"><span class="pt">Seu catálogo já roda no YouTube. <em>Em canais de terceiros.</em></span><span class="en">Your catalog already runs on YouTube. <em>On third-party channels.</em></span></h2>
-        <p class="sec-sub"><span class="pt">Diagnóstico Content ID da One Big Media: o que já circula, o que está reivindicado e o que é receita deixada na mesa.</span><span class="en">One Big Media's Content ID diagnostic: what already circulates, what's claimed, and what's revenue left on the table.</span></p>
+        <h2 class="sec-title"><span class="pt">Seu catálogo já roda no YouTube. <em>Em canais de terceiros.</em></span><span class="en">Your catalog already runs on YouTube. <em>On third-party channels.</em></span><span class="es">Tu catálogo ya circula en YouTube. <em>En canales de terceros.</em></span></h2>
+        <p class="sec-sub"><span class="pt">Diagnóstico Content ID da One Big Media: o que já circula, o que está reivindicado e o que é receita deixada na mesa.</span><span class="en">One Big Media's Content ID diagnostic: what already circulates, what's claimed, and what's revenue left on the table.</span><span class="es">Diagnóstico de Content ID de One Big Media: lo que ya circula, lo que está reivindicado y lo que es ingreso dejado sobre la mesa.</span></p>
       </div></div>
 
       <div class="load four">
-        <div class="cell"><div class="v">2.071</div><div class="k"><span class="pt">Conteúdos TIS no YouTube</span><span class="en">TIS contents on YouTube</span></div></div>
-        <div class="cell"><div class="v">750M</div><div class="k"><span class="pt">Views totais mapeadas</span><span class="en">Total views mapped</span></div></div>
-        <div class="cell"><div class="v">741</div><div class="k"><span class="pt">Vídeos sem reivindicação</span><span class="en">Unclaimed videos</span></div></div>
-        <div class="cell"><div class="v">US$ <span class="pt">98 mil</span><span class="en">98K</span></div><div class="k"><span class="pt">Valor unclaimed mapeado</span><span class="en">Mapped unclaimed value</span></div></div>
+        <div class="cell"><div class="v">2.071</div><div class="k"><span class="pt">Conteúdos TIS no YouTube</span><span class="en">TIS contents on YouTube</span><span class="es">Contenidos TIS en YouTube</span></div></div>
+        <div class="cell"><div class="v">750M</div><div class="k"><span class="pt">Views totais mapeadas</span><span class="en">Total views mapped</span><span class="es">Views totales mapeadas</span></div></div>
+        <div class="cell"><div class="v">741</div><div class="k"><span class="pt">Vídeos sem reivindicação</span><span class="en">Unclaimed videos</span><span class="es">Videos sin reivindicar</span></div></div>
+        <div class="cell"><div class="v">US$ <span class="pt">98 mil</span><span class="en">98K</span><span class="es">98 mil</span></div><div class="k"><span class="pt">Valor unclaimed mapeado</span><span class="en">Mapped unclaimed value</span><span class="es">Valor sin reivindicar mapeado</span></div></div>
       </div>
 
       <div style="margin-top:36px">
-        <p class="refs-title"><span class="pt">Reivindicado × sem reivindicação</span><span class="en">Claimed vs. unclaimed</span></p>
+        <p class="refs-title"><span class="pt">Reivindicado × sem reivindicação</span><span class="en">Claimed vs. unclaimed</span><span class="es">Reivindicado × sin reivindicar</span></p>
         <div class="split">
-          <div class="split-seg seg-claimed"><span class="pct">64%</span><span class="lbl"><span class="pt">1.328 claimed · parceiros TIS</span><span class="en">1,328 claimed · TIS partners</span></span></div>
-          <div class="split-seg seg-unclaimed"><span class="pct">36%</span><span class="lbl"><span class="pt">741 unclaimed</span><span class="en">741 unclaimed</span></span></div>
+          <div class="split-seg seg-claimed"><span class="pct">64%</span><span class="lbl"><span class="pt">1.328 claimed · parceiros TIS</span><span class="en">1,328 claimed · TIS partners</span><span class="es">1.328 claimed · socios TIS</span></span></div>
+          <div class="split-seg seg-unclaimed"><span class="pct">36%</span><span class="lbl"><span class="pt">741 unclaimed</span><span class="en">741 unclaimed</span><span class="es">741 unclaimed</span></span></div>
         </div>
         <div class="split-cap">
-          <span><span class="pt">Claimed: valor estimado</span><span class="en">Claimed: estimated value</span> <b>US$ 2,2M</b></span>
-          <span><span class="pt">Unclaimed: receita na mesa</span><span class="en">Unclaimed: revenue on the table</span> <b>US$ <span class="pt">98 mil</span><span class="en">98K</span></b></span>
+          <span><span class="pt">Claimed: valor estimado</span><span class="en">Claimed: estimated value</span><span class="es">Claimed: valor estimado</span> <b>US$ 2,2M</b></span>
+          <span><span class="pt">Unclaimed: receita na mesa</span><span class="en">Unclaimed: revenue on the table</span><span class="es">Unclaimed: ingreso sobre la mesa</span> <b>US$ <span class="pt">98 mil</span><span class="en">98K</span><span class="es">98 mil</span></b></span>
         </div>
       </div>
 
       <div class="grid-2" style="margin-top:40px">
         <div>
-          <p class="refs-title"><span class="pt">Amostra de 5 vídeos de terceiros</span><span class="en">Sample of 5 third-party videos</span></p>
+          <p class="refs-title"><span class="pt">Amostra de 5 vídeos de terceiros</span><span class="en">Sample of 5 third-party videos</span><span class="es">Muestra de 5 videos de terceros</span></p>
           <div class="table-scroll"><table>
-            <thead><tr><th><span class="pt">Conteúdo</span><span class="en">Content</span></th><th class="num">Views</th><th class="num"><span class="pt">Monetização pot.</span><span class="en">Potential monet.</span></th></tr></thead>
+            <thead><tr><th><span class="pt">Conteúdo</span><span class="en">Content</span><span class="es">Contenido</span></th><th class="num">Views</th><th class="num"><span class="pt">Monetização pot.</span><span class="en">Potential monet.</span><span class="es">Monetización pot.</span></th></tr></thead>
             <tbody>
               <tr><td class="ttl">La Despedida · Tiempo Final</td><td class="num">640.000</td><td class="num">US$ 1.200</td></tr>
               <tr><td class="ttl">Juego Limpio cap. 1 HD</td><td class="num">644.000</td><td class="num">US$ 1.200</td></tr>
@@ -686,36 +688,36 @@
           </table></div>
         </div>
         <div>
-          <p class="refs-title"><span class="pt">O que o estudo mostra</span><span class="en">What the study shows</span></p>
+          <p class="refs-title"><span class="pt">O que o estudo mostra</span><span class="en">What the study shows</span><span class="es">Lo que muestra el estudio</span></p>
           <ul class="klist">
-            <li><span class="pt">A receita das <strong>views passadas não é recuperável</strong>, a oportunidade é daqui pra frente.</span><span class="en">Revenue from <strong>past views isn't recoverable</strong>, the opportunity is forward-looking.</span></li>
-            <li><span class="pt">Os parceiros atuais da TIS fazem um bom trabalho: <strong>64% já claimed</strong> (US$ 2,2M).</span><span class="en">TIS's current partners do a good job: <strong>64% already claimed</strong> (US$2.2M).</span></li>
-            <li><span class="pt">A oportunidade real está no <strong>conteúdo antigo/unclaimed</strong>: 741 vídeos (~US$ 98 mil) sendo deixados na mesa.</span><span class="en">The real opportunity is the <strong>old/unclaimed content</strong>: 741 videos (~US$98K) left on the table.</span></li>
-            <li><span class="pt">Tudo depende da <strong>titularidade dos IPs</strong>, condicionado aos direitos que a TIS efetivamente detém.</span><span class="en">Everything depends on <strong>IP ownership</strong>, conditioned on the rights TIS actually holds.</span></li>
-            <li class="warn"><span class="pt"><strong>Precisão de ~50% nesta fase</strong> (sem acesso ao acervo contratual); com o contrato fechado, vai a 100%.</span><span class="en"><strong>~50% precision at this stage</strong> (no contract access); once the contract is closed, it reaches 100%.</span></li>
-            <li><span class="pt">Os dados geram <strong>business intelligence</strong> para a TIS sobre onde o conteúdo circula e performa.</span><span class="en">The data generates <strong>business intelligence</strong> for TIS on where content circulates and performs.</span></li>
+            <li><span class="pt">A receita das <strong>views passadas não é recuperável</strong>, a oportunidade é daqui pra frente.</span><span class="en">Revenue from <strong>past views isn't recoverable</strong>, the opportunity is forward-looking.</span><span class="es">El ingreso de las <strong>views pasadas no es recuperable</strong>, la oportunidad es de aquí en adelante.</span></li>
+            <li><span class="pt">Os parceiros atuais da TIS fazem um bom trabalho: <strong>64% já claimed</strong> (US$ 2,2M).</span><span class="en">TIS's current partners do a good job: <strong>64% already claimed</strong> (US$2.2M).</span><span class="es">Los socios actuales de TIS hacen un buen trabajo: <strong>64% ya claimed</strong> (US$ 2,2M).</span></li>
+            <li><span class="pt">A oportunidade real está no <strong>conteúdo antigo/unclaimed</strong>: 741 vídeos (~US$ 98 mil) sendo deixados na mesa.</span><span class="en">The real opportunity is the <strong>old/unclaimed content</strong>: 741 videos (~US$98K) left on the table.</span><span class="es">La oportunidad real está en el <strong>contenido antiguo/unclaimed</strong>: 741 videos (~US$ 98 mil) dejados sobre la mesa.</span></li>
+            <li><span class="pt">Tudo depende da <strong>titularidade dos IPs</strong>, condicionado aos direitos que a TIS efetivamente detém.</span><span class="en">Everything depends on <strong>IP ownership</strong>, conditioned on the rights TIS actually holds.</span><span class="es">Todo depende de la <strong>titularidad de los IPs</strong>, condicionado a los derechos que TIS efectivamente posee.</span></li>
+            <li class="warn"><span class="pt"><strong>Precisão de ~50% nesta fase</strong> (sem acesso ao acervo contratual); com o contrato fechado, vai a 100%.</span><span class="en"><strong>~50% precision at this stage</strong> (no contract access); once the contract is closed, it reaches 100%.</span><span class="es"><strong>Precisión de ~50% en esta fase</strong> (sin acceso al acervo contractual); con el contrato cerrado, llega a 100%.</span></li>
+            <li><span class="pt">Os dados geram <strong>business intelligence</strong> para a TIS sobre onde o conteúdo circula e performa.</span><span class="en">The data generates <strong>business intelligence</strong> for TIS on where content circulates and performs.</span><span class="es">Los datos generan <strong>business intelligence</strong> para TIS sobre dónde circula y performa el contenido.</span></li>
           </ul>
         </div>
       </div>
 
-      <div class="callout" style="margin-top:28px"><span class="tag"><span class="pt">Escopo além da planilha</span><span class="en">Scope beyond the list</span></span><span class="pt">O diagnóstico localizou IPs que <strong>não constam na planilha de 47 títulos</strong> (ex.: <em>Motel Tiempo Final</em>, <em>Tiempo Final</em>), sugerindo que a biblioteca licenciável da TIS é maior que a lista enviada.</span><span class="en">The diagnostic found IPs <strong>not on the 47-title list</strong> (e.g. <em>Motel Tiempo Final</em>, <em>Tiempo Final</em>), suggesting TIS's licensable library is larger than the list shared.</span></div>
+      <div class="callout" style="margin-top:28px"><span class="tag"><span class="pt">Escopo além da planilha</span><span class="en">Scope beyond the list</span><span class="es">Alcance más allá de la lista</span></span><span class="pt">O diagnóstico localizou IPs que <strong>não constam na planilha de 47 títulos</strong> (ex.: <em>Motel Tiempo Final</em>, <em>Tiempo Final</em>), sugerindo que a biblioteca licenciável da TIS é maior que a lista enviada.</span><span class="en">The diagnostic found IPs <strong>not on the 47-title list</strong> (e.g. <em>Motel Tiempo Final</em>, <em>Tiempo Final</em>), suggesting TIS's licensable library is larger than the list shared.</span><span class="es">El diagnóstico localizó IPs <strong>fuera de la lista de 47 títulos</strong> (ej.: <em>Motel Tiempo Final</em>, <em>Tiempo Final</em>), lo que sugiere que la biblioteca licenciable de TIS es mayor que la lista enviada.</span></div>
 
-      <div class="callout gold" style="margin-top:18px"><span class="tag"><span class="pt">Implicação para a proposta</span><span class="en">Implication for the proposal</span></span><span class="pt">A <strong>gestão de Content ID é a competência histórica da One Big Media</strong> (parceira oficial do YouTube há 16+ anos): os 741 unclaimed são um resultado rápido e mensurável já nos primeiros meses. E as <strong>750M de views de terceiros comprovam a demanda orgânica</strong> pelo catálogo, hoje capturada por canais que não pagam nada à TIS. Os canais oficiais capturam essa demanda.</span><span class="en"><strong>Content ID management is One Big Media's historic competency</strong> (official YouTube partner for 16+ years): the 741 unclaimed videos are a fast, measurable win in the first months. And the <strong>750M third-party views prove organic demand</strong> for the catalog, today captured by channels that pay TIS nothing. The official channels capture that demand.</span></div>
+      <div class="callout gold" style="margin-top:18px"><span class="tag"><span class="pt">Implicação para a proposta</span><span class="en">Implication for the proposal</span><span class="es">Implicación para la propuesta</span></span><span class="pt">A <strong>gestão de Content ID é a competência histórica da One Big Media</strong> (parceira oficial do YouTube há 16+ anos): os 741 unclaimed são um resultado rápido e mensurável já nos primeiros meses. E as <strong>750M de views de terceiros comprovam a demanda orgânica</strong> pelo catálogo, hoje capturada por canais que não pagam nada à TIS. Os canais oficiais capturam essa demanda.</span><span class="en"><strong>Content ID management is One Big Media's historic competency</strong> (official YouTube partner for 16+ years): the 741 unclaimed videos are a fast, measurable win in the first months. And the <strong>750M third-party views prove organic demand</strong> for the catalog, today captured by channels that pay TIS nothing. The official channels capture that demand.</span><span class="es"><strong>La gestión de Content ID es la competencia histórica de One Big Media</strong> (socio oficial de YouTube desde hace 16+ años): los 741 videos unclaimed son un resultado rápido y medible en los primeros meses. Y las <strong>750M de views de terceros comprueban la demanda orgánica</strong> por el catálogo, hoy capturada por canales que no pagan nada a TIS. Los canales oficiales capturan esa demanda.</span></div>
 
-      <p class="refs-title" style="margin-top:44px"><span class="pt">Benchmarks que validam a estratégia de canais</span><span class="en">Benchmarks that validate the channel strategy</span></p>
+      <p class="refs-title" style="margin-top:44px"><span class="pt">Benchmarks que validam a estratégia de canais</span><span class="en">Benchmarks that validate the channel strategy</span><span class="es">Benchmarks que validan la estrategia de canales</span></p>
       <div class="bmk-grid">
         <div class="bmk">
           <div class="bmk-name">Globoplay Novelas / Canal Viva</div>
-          <div class="bmk-stats"><div class="s"><span class="v">3M+</span><span class="k"><span class="pt">inscritos</span><span class="en">subscribers</span></span></div><div class="s"><span class="v">2,8B</span><span class="k">views</span></div><div class="s"><span class="v">10.000+</span><span class="k"><span class="pt">vídeos</span><span class="en">videos</span></span></div><div class="s"><span class="v">US$ 2M+</span><span class="k">AdSense est.</span></div></div>
-          <p class="bmk-desc"><span class="pt">Catálogo legado de novelas, movido a nostalgia, vira ativo digital altamente monetizável.</span><span class="en">A legacy telenovela catalog, driven by nostalgia, becomes a highly monetizable digital asset.</span></p>
+          <div class="bmk-stats"><div class="s"><span class="v">3M+</span><span class="k"><span class="pt">inscritos</span><span class="en">subscribers</span><span class="es">suscriptores</span></span></div><div class="s"><span class="v">2,8B</span><span class="k">views</span></div><div class="s"><span class="v">10.000+</span><span class="k"><span class="pt">vídeos</span><span class="en">videos</span><span class="es">videos</span></span></div><div class="s"><span class="v">US$ 2M+</span><span class="k">AdSense est.</span></div></div>
+          <p class="bmk-desc"><span class="pt">Catálogo legado de novelas, movido a nostalgia, vira ativo digital altamente monetizável.</span><span class="en">A legacy telenovela catalog, driven by nostalgia, becomes a highly monetizable digital asset.</span><span class="es">Catálogo legado de telenovelas, movido por la nostalgia, se vuelve un activo digital altamente monetizable.</span></p>
         </div>
         <div class="bmk">
           <div class="bmk-name">Filmelier TV BR</div>
-          <div class="bmk-stats"><div class="s"><span class="v">525 mil</span><span class="k"><span class="pt">inscritos</span><span class="en">subscribers</span></span></div><div class="s"><span class="v">460</span><span class="k"><span class="pt">vídeos</span><span class="en">videos</span></span></div><div class="s"><span class="v">Nubank</span><span class="k"><span class="pt">patrocínio master</span><span class="en">master sponsor</span></span></div></div>
-          <p class="bmk-desc"><span class="pt">Além do AdSense, há receita via sponsorship de marca no modelo de canal de catálogo.</span><span class="en">Beyond AdSense, there's brand-sponsorship revenue in the catalog-channel model.</span></p>
+          <div class="bmk-stats"><div class="s"><span class="v">525 mil</span><span class="k"><span class="pt">inscritos</span><span class="en">subscribers</span><span class="es">suscriptores</span></span></div><div class="s"><span class="v">460</span><span class="k"><span class="pt">vídeos</span><span class="en">videos</span><span class="es">videos</span></span></div><div class="s"><span class="v">Nubank</span><span class="k"><span class="pt">patrocínio master</span><span class="en">master sponsor</span><span class="es">patrocinio máster</span></span></div></div>
+          <p class="bmk-desc"><span class="pt">Além do AdSense, há receita via sponsorship de marca no modelo de canal de catálogo.</span><span class="en">Beyond AdSense, there's brand-sponsorship revenue in the catalog-channel model.</span><span class="es">Además del AdSense, hay ingreso vía sponsorship de marca en el modelo de canal de catálogo.</span></p>
         </div>
       </div>
-      <p class="note"><span class="pt">Exemplos de IPs localizados: Pandillas Guerra y Paz, Juego Limpio, Motel Tiempo Final, Tiempo Final. Todos os valores desta seção seguem a ressalva de precisão de ~50% na fase atual.</span><span class="en">Sample IPs located: Pandillas Guerra y Paz, Juego Limpio, Motel Tiempo Final, Tiempo Final. All figures in this section carry the ~50% precision caveat for the current phase.</span></p>
+      <p class="note"><span class="pt">Exemplos de IPs localizados: Pandillas Guerra y Paz, Juego Limpio, Motel Tiempo Final, Tiempo Final. Todos os valores desta seção seguem a ressalva de precisão de ~50% na fase atual.</span><span class="en">Sample IPs located: Pandillas Guerra y Paz, Juego Limpio, Motel Tiempo Final, Tiempo Final. All figures in this section carry the ~50% precision caveat for the current phase.</span><span class="es">IPs de muestra localizados: Pandillas Guerra y Paz, Juego Limpio, Motel Tiempo Final, Tiempo Final. Todas las cifras de esta sección llevan la salvedad de precisión de ~50% para la fase actual.</span></p>
     </div>
   </section>
 
@@ -723,116 +725,116 @@
   <section class="block" id="investment" style="background:var(--bg2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)">
     <div class="wrap reveal">
       <div class="sec-head"><span class="sec-num">08</span><div>
-        <h2 class="sec-title"><span class="pt">Feche a rede. <em>Pague menos por canal.</em></span><span class="en">Commit to the network. <em>Pay less per channel.</em></span></h2>
-        <p class="sec-sub"><span class="pt">Fechar a gestão dos quatro canais reduz a tarifa por canal em um terço.</span><span class="en">Committing to all four channels cuts the per-channel rate by a third.</span></p>
+        <h2 class="sec-title"><span class="pt">Feche a rede. <em>Pague menos por canal.</em></span><span class="en">Commit to the network. <em>Pay less per channel.</em></span><span class="es">Comprométete con la red. <em>Paga menos por canal.</em></span></h2>
+        <p class="sec-sub"><span class="pt">Fechar a gestão dos quatro canais reduz a tarifa por canal em um terço.</span><span class="en">Committing to all four channels cuts the per-channel rate by a third.</span><span class="es">Comprometerse con los cuatro canales reduce la tarifa por canal en un tercio.</span></p>
       </div></div>
 
       <div class="pricing-toggle" id="pricingToggle">
-        <button class="ptog active" data-price="p-network"><span class="pt">Rede de 4 canais</span><span class="en">Network of 4</span></button>
-        <button class="ptog" data-price="p-single"><span class="pt">Canal avulso</span><span class="en">Single channel</span></button>
+        <button class="ptog active" data-price="p-network"><span class="pt">Rede de 4 canais</span><span class="en">Network of 4</span><span class="es">Red de 4</span></button>
+        <button class="ptog" data-price="p-single"><span class="pt">Canal avulso</span><span class="en">Single channel</span><span class="es">Canal individual</span></button>
       </div>
       <div id="p-network" class="pprice active">
         <div class="price rec">
-          <span class="price-tag"><span class="pt">Rede de 4 canais · recomendado</span><span class="en">Network of 4 channels · recommended</span></span>
-          <div class="price-amount"><span class="cur">US$</span><span class="val"><span class="pt">2.000</span><span class="en">2,000</span></span><span class="per"><span class="pt">/mês por canal</span><span class="en">/mo per channel</span></span></div>
-          <p class="price-desc"><span class="pt">Trabalho completo em cada canal quando a TIS fecha a gestão dos quatro canais sugeridos. Cada canal mantém a operação integral, só o preço unitário cai.</span><span class="en">Full work on every channel when TIS closes management of all four suggested channels. Each channel keeps the complete operation, only the unit price drops.</span></p>
-          <div class="price-save"><span class="pt">−33% por canal · economia de US$ 48.000/ano</span><span class="en">−33% per channel · saves US$48,000/year</span></div>
+          <span class="price-tag"><span class="pt">Rede de 4 canais · recomendado</span><span class="en">Network of 4 channels · recommended</span><span class="es">Red de 4 canales · recomendado</span></span>
+          <div class="price-amount"><span class="cur">US$</span><span class="val"><span class="pt">2.000</span><span class="en">2,000</span><span class="es">2.000</span></span><span class="per"><span class="pt">/mês por canal</span><span class="en">/mo per channel</span><span class="es">/mes por canal</span></span></div>
+          <p class="price-desc"><span class="pt">Trabalho completo em cada canal quando a TIS fecha a gestão dos quatro canais sugeridos. Cada canal mantém a operação integral, só o preço unitário cai.</span><span class="en">Full work on every channel when TIS closes management of all four suggested channels. Each channel keeps the complete operation, only the unit price drops.</span><span class="es">Trabajo completo en cada canal cuando TIS cierra la gestión de los cuatro canales sugeridos. Cada canal mantiene la operación integral, solo baja el precio unitario.</span></p>
+          <div class="price-save"><span class="pt">−33% por canal · economia de US$ 48.000/ano</span><span class="en">−33% per channel · saves US$48,000/year</span><span class="es">−33% por canal · ahorro de US$ 48.000/año</span></div>
         </div>
       </div>
       <div id="p-single" class="pprice">
         <div class="price">
-          <span class="price-tag"><span class="pt">Canal avulso</span><span class="en">Single channel</span></span>
-          <div class="price-amount"><span class="cur">US$</span><span class="val"><span class="pt">3.000</span><span class="en">3,000</span></span><span class="per"><span class="pt">/mês por canal</span><span class="en">/mo per channel</span></span></div>
-          <p class="price-desc"><span class="pt">Modelo da proposta inicial, gestão completa de um único canal, tarifa de referência.</span><span class="en">The initial-proposal model, full management of a single channel, reference rate.</span></p>
-          <div class="price-save"><span class="pt">Tarifa de referência</span><span class="en">Reference rate</span></div>
+          <span class="price-tag"><span class="pt">Canal avulso</span><span class="en">Single channel</span><span class="es">Canal individual</span></span>
+          <div class="price-amount"><span class="cur">US$</span><span class="val"><span class="pt">3.000</span><span class="en">3,000</span><span class="es">3.000</span></span><span class="per"><span class="pt">/mês por canal</span><span class="en">/mo per channel</span><span class="es">/mes por canal</span></span></div>
+          <p class="price-desc"><span class="pt">Modelo da proposta inicial, gestão completa de um único canal, tarifa de referência.</span><span class="en">The initial-proposal model, full management of a single channel, reference rate.</span><span class="es">El modelo de la propuesta inicial, gestión completa de un único canal, tarifa de referencia.</span></p>
+          <div class="price-save"><span class="pt">Tarifa de referência</span><span class="en">Reference rate</span><span class="es">Tarifa de referencia</span></div>
         </div>
       </div>
 
       <!-- CALCULATOR -->
       <div class="calc" style="margin-top:38px">
         <div class="calc-head">
-          <span class="calc-title"><span class="pt">Simulador de escopo, arraste os canais</span><span class="en">Scope simulator, drag the channels</span></span>
+          <span class="calc-title"><span class="pt">Simulador de escopo, arraste os canais</span><span class="en">Scope simulator, drag the channels</span><span class="es">Simulador de contratación, arrastra los canales</span></span>
         </div>
-        <div class="calc-chan"><span id="calcN">4</span><small><span class="pt">canais contratados</span><span class="en">channels contracted</span></small></div>
+        <div class="calc-chan"><span id="calcN">4</span><small><span class="pt">canais contratados</span><span class="en">channels contracted</span><span class="es">canales contratados</span></small></div>
         <div class="calc-slider-wrap"><input type="range" id="calcSlider" min="1" max="4" value="4" step="1"></div>
         <div class="calc-ticks"><span>1</span><span>2</span><span>3</span><span>4</span></div>
         <div class="calc-out">
-          <div class="calc-cell"><div class="v" id="calcRate">US$ 2.000</div><div class="k"><span class="pt">tarifa / canal / mês</span><span class="en">rate / channel / mo</span></div></div>
-          <div class="calc-cell"><div class="v" id="calcMonthly">US$ 8.000</div><div class="k"><span class="pt">total mensal</span><span class="en">monthly total</span></div></div>
-          <div class="calc-cell"><div class="v" id="calcAnnual">US$ 96 mil</div><div class="k"><span class="pt">run-rate anual</span><span class="en">annual run-rate</span></div></div>
-          <div class="calc-cell"><div class="v" id="calcSave" style="color:var(--gold)">US$ 48 mil</div><div class="k"><span class="pt">economia / ano vs. avulso</span><span class="en">saved / year vs. single</span></div></div>
+          <div class="calc-cell"><div class="v" id="calcRate">US$ 2.000</div><div class="k"><span class="pt">tarifa / canal / mês</span><span class="en">rate / channel / mo</span><span class="es">tarifa / canal / mes</span></div></div>
+          <div class="calc-cell"><div class="v" id="calcMonthly">US$ 8.000</div><div class="k"><span class="pt">total mensal</span><span class="en">monthly total</span><span class="es">total mensual</span></div></div>
+          <div class="calc-cell"><div class="v" id="calcAnnual">US$ 96 mil</div><div class="k"><span class="pt">run-rate anual</span><span class="en">annual run-rate</span><span class="es">run-rate anual</span></div></div>
+          <div class="calc-cell"><div class="v" id="calcSave" style="color:var(--gold)">US$ 48 mil</div><div class="k"><span class="pt">economia / ano vs. avulso</span><span class="en">saved / year vs. single</span><span class="es">ahorro / año vs. individual</span></div></div>
         </div>
         <div class="calc-insight" id="calcInsight"></div>
       </div>
 
       <!-- INVESTMENT SUMMARY -->
       <div class="chart-card">
-        <p class="refs-title"><span class="pt">Investimento, primeiros 12 meses (rollout escalonado)</span><span class="en">Investment, first 12 months (staggered rollout)</span></p>
+        <p class="refs-title"><span class="pt">Investimento, primeiros 12 meses (rollout escalonado)</span><span class="en">Investment, first 12 months (staggered rollout)</span><span class="es">Inversión, primeros 12 meses (rollout escalonado)</span></p>
         <div class="load two" style="margin-top:8px">
-          <div class="cell"><div class="v">US$ <span class="pt">60 mil</span><span class="en">60K</span></div><div class="k"><span class="pt">1º ano (rampa)</span><span class="en">Year 1 (ramp)</span></div><div class="sub"><span class="pt">soma dos 12 meses escalonados</span><span class="en">sum of the 12 staggered months</span></div></div>
-          <div class="cell"><div class="v">US$ <span class="pt">96 mil</span><span class="en">96K</span></div><div class="k"><span class="pt">run-rate anual</span><span class="en">annual run-rate</span></div><div class="sub"><span class="pt">4 canais no ar (US$ 8.000/mês)</span><span class="en">4 channels live (US$8,000/mo)</span></div></div>
+          <div class="cell"><div class="v">US$ <span class="pt">60 mil</span><span class="en">60K</span><span class="es">60 mil</span></div><div class="k"><span class="pt">1º ano (rampa)</span><span class="en">Year 1 (ramp)</span><span class="es">1.er año (rampa)</span></div><div class="sub"><span class="pt">soma dos 12 meses escalonados</span><span class="en">sum of the 12 staggered months</span><span class="es">suma de los 12 meses escalonados</span></div></div>
+          <div class="cell"><div class="v">US$ <span class="pt">96 mil</span><span class="en">96K</span><span class="es">96 mil</span></div><div class="k"><span class="pt">run-rate anual</span><span class="en">annual run-rate</span><span class="es">run-rate anual</span></div><div class="sub"><span class="pt">4 canais no ar (US$ 8.000/mês)</span><span class="en">4 channels live (US$8,000/mo)</span><span class="es">4 canales al aire (US$ 8.000/mes)</span></div></div>
         </div>
       </div>
 
       <!-- PAYBACK CALCULATOR -->
       <div class="calc" style="margin-top:38px">
-        <div class="calc-head"><span class="calc-title"><span class="pt">Calculadora de payback, projeção de alcance</span><span class="en">Payback calculator, reach projection</span></span></div>
+        <div class="calc-head"><span class="calc-title"><span class="pt">Calculadora de payback, projeção de alcance</span><span class="en">Payback calculator, reach projection</span><span class="es">Calculadora de payback, proyección de alcance</span></span></div>
         <div class="pb-inputs">
           <div class="pb-field">
-            <div class="pb-lab"><span><span class="pt">Views mensais (maturidade)</span><span class="en">Monthly views (maturity)</span></span><span class="pb-val" id="pbViewsV">3M</span></div>
+            <div class="pb-lab"><span><span class="pt">Views mensais (maturidade)</span><span class="en">Monthly views (maturity)</span><span class="es">Views mensuales (madurez)</span></span><span class="pb-val" id="pbViewsV">3M</span></div>
             <input type="range" class="range" id="pbViews" min="100000" max="20000000" step="100000" value="3000000" aria-label="Views">
           </div>
           <div class="pb-field">
-            <div class="pb-lab"><span>RPM <span class="pt">(US$ / 1.000 views)</span><span class="en">(US$ / 1,000 views)</span></span><span class="pb-val" id="pbRpmV">US$ 1,00</span></div>
+            <div class="pb-lab"><span>RPM <span class="pt">(US$ / 1.000 views)</span><span class="en">(US$ / 1,000 views)</span><span class="es">(US$ / 1.000 views)</span></span><span class="pb-val" id="pbRpmV">US$ 1,00</span></div>
             <input type="range" class="range" id="pbRpm" min="0.3" max="4" step="0.1" value="1" aria-label="RPM">
           </div>
           <div class="pb-field">
-            <div class="pb-lab"><span><span class="pt">Investimento mensal / canal</span><span class="en">Monthly investment / channel</span></span><span class="pb-val" id="pbInvV">US$ 2.000</span></div>
+            <div class="pb-lab"><span><span class="pt">Investimento mensal / canal</span><span class="en">Monthly investment / channel</span><span class="es">Inversión mensual / canal</span></span><span class="pb-val" id="pbInvV">US$ 2.000</span></div>
             <input type="range" class="range" id="pbInv" min="1000" max="8000" step="500" value="2000" aria-label="Investment">
           </div>
         </div>
 
         <div class="calc-out">
-          <div class="calc-cell"><div class="v" id="pbRev">US$ 3.000</div><div class="k"><span class="pt">receita mensal (maturidade)</span><span class="en">monthly revenue (maturity)</span></div></div>
-          <div class="calc-cell"><div class="v" id="pbNet" style="color:var(--gold)">+US$ 1.000</div><div class="k"><span class="pt">resultado mensal</span><span class="en">monthly result</span></div></div>
-          <div class="calc-cell"><div class="v" id="pbRoi">1,5×</div><div class="k"><span class="pt">ROI na maturidade</span><span class="en">ROI at maturity</span></div></div>
-          <div class="calc-cell"><div class="v" id="pbPay" style="color:var(--gold)">17 meses</div><div class="k"><span class="pt">payback estimado</span><span class="en">estimated payback</span></div></div>
+          <div class="calc-cell"><div class="v" id="pbRev">US$ 3.000</div><div class="k"><span class="pt">receita mensal (maturidade)</span><span class="en">monthly revenue (maturity)</span><span class="es">ingreso mensual (madurez)</span></div></div>
+          <div class="calc-cell"><div class="v" id="pbNet" style="color:var(--gold)">+US$ 1.000</div><div class="k"><span class="pt">resultado mensal</span><span class="en">monthly result</span><span class="es">resultado mensual</span></div></div>
+          <div class="calc-cell"><div class="v" id="pbRoi">1,5×</div><div class="k"><span class="pt">ROI na maturidade</span><span class="en">ROI at maturity</span><span class="es">ROI en la madurez</span></div></div>
+          <div class="calc-cell"><div class="v" id="pbPay" style="color:var(--gold)">17 meses</div><div class="k"><span class="pt">payback estimado</span><span class="en">estimated payback</span><span class="es">payback estimado</span></div></div>
         </div>
 
         <div class="pb-proj">
-          <p class="refs-title"><span class="pt">Projeção de alcance (rampa até o mês 12)</span><span class="en">Reach projection (ramp to month 12)</span></p>
+          <p class="refs-title"><span class="pt">Projeção de alcance (rampa até o mês 12)</span><span class="en">Reach projection (ramp to month 12)</span><span class="es">Proyección de alcance (rampa hasta el mes 12)</span></p>
           <div class="pb-bars">
-            <div class="pb-bar-row"><span class="m"><span class="pt">Mês 3</span><span class="en">Month 3</span></span><div class="pb-track"><div class="pb-fill" id="pbBar3" style="width:25%"></div></div><span class="bv" id="pbV3">750K</span></div>
-            <div class="pb-bar-row"><span class="m"><span class="pt">Mês 6</span><span class="en">Month 6</span></span><div class="pb-track"><div class="pb-fill" id="pbBar6" style="width:50%"></div></div><span class="bv" id="pbV6">1,5M</span></div>
-            <div class="pb-bar-row"><span class="m"><span class="pt">Mês 12</span><span class="en">Month 12</span></span><div class="pb-track"><div class="pb-fill" id="pbBar12" style="width:100%"></div></div><span class="bv" id="pbV12">3M</span></div>
+            <div class="pb-bar-row"><span class="m"><span class="pt">Mês 3</span><span class="en">Month 3</span><span class="es">Mes 3</span></span><div class="pb-track"><div class="pb-fill" id="pbBar3" style="width:25%"></div></div><span class="bv" id="pbV3">750K</span></div>
+            <div class="pb-bar-row"><span class="m"><span class="pt">Mês 6</span><span class="en">Month 6</span><span class="es">Mes 6</span></span><div class="pb-track"><div class="pb-fill" id="pbBar6" style="width:50%"></div></div><span class="bv" id="pbV6">1,5M</span></div>
+            <div class="pb-bar-row"><span class="m"><span class="pt">Mês 12</span><span class="en">Month 12</span><span class="es">Mes 12</span></span><div class="pb-track"><div class="pb-fill" id="pbBar12" style="width:100%"></div></div><span class="bv" id="pbV12">3M</span></div>
           </div>
           <div class="pb-tot">
-            <div class="calc-cell"><div class="v" id="pbYViews">19,5M</div><div class="k"><span class="pt">views acumuladas · 1º ano</span><span class="en">cumulative views · year 1</span></div></div>
-            <div class="calc-cell"><div class="v" id="pbYRev">US$ 19.500</div><div class="k"><span class="pt">receita AdSense · 1º ano</span><span class="en">AdSense revenue · year 1</span></div></div>
-            <div class="calc-cell"><div class="v" id="pbYNet" style="color:var(--red2)">-US$ 4.500</div><div class="k"><span class="pt">resultado · 1º ano</span><span class="en">result · year 1</span></div></div>
+            <div class="calc-cell"><div class="v" id="pbYViews">19,5M</div><div class="k"><span class="pt">views acumuladas · 1º ano</span><span class="en">cumulative views · year 1</span><span class="es">views acumuladas · 1.er año</span></div></div>
+            <div class="calc-cell"><div class="v" id="pbYRev">US$ 19.500</div><div class="k"><span class="pt">receita AdSense · 1º ano</span><span class="en">AdSense revenue · year 1</span><span class="es">ingreso AdSense · 1.er año</span></div></div>
+            <div class="calc-cell"><div class="v" id="pbYNet" style="color:var(--red2)">-US$ 4.500</div><div class="k"><span class="pt">resultado · 1º ano</span><span class="en">result · year 1</span><span class="es">resultado · 1.er año</span></div></div>
           </div>
         </div>
-        <p class="note"><span class="pt">Projeção ilustrativa: assume rampa de audiência até a maturidade no mês 12 e RPM constante. Não é garantia de resultado; o RPM real varia por idioma, formato e período, e não inclui receitas de memberships, Super features ou patrocínio de marca.</span><span class="en">Illustrative projection: assumes an audience ramp to maturity by month 12 and constant RPM. Not a guarantee of results; actual RPM varies by language, format and season, and excludes memberships, Super features and brand-sponsorship revenue.</span></p>
+        <p class="note"><span class="pt">Projeção ilustrativa: assume rampa de audiência até a maturidade no mês 12 e RPM constante. Não é garantia de resultado; o RPM real varia por idioma, formato e período, e não inclui receitas de memberships, Super features ou patrocínio de marca.</span><span class="en">Illustrative projection: assumes an audience ramp to maturity by month 12 and constant RPM. Not a guarantee of results; actual RPM varies by language, format and season, and excludes memberships, Super features and brand-sponsorship revenue.</span><span class="es">Proyección ilustrativa: asume una rampa de audiencia hasta la madurez en el mes 12 y RPM constante. No es garantía de resultado; el RPM real varía por idioma, formato y temporada, y no incluye memberships, Super features ni patrocinio de marca.</span></p>
       </div>
 
-      <div class="callout gold" style="margin-top:30px"><span class="tag"><span class="pt">Termos de contrato</span><span class="en">Contract terms</span></span><span class="pt">Contrato de <strong>12 meses por canal, com renovação automática</strong>. Cada canal tem seu próprio ciclo de 12 meses a partir da data de lançamento, o compromisso acompanha a entrada escalonada, não trava tudo de uma vez.</span><span class="en"><strong>12-month contract per channel, with automatic renewal.</strong> Each channel runs its own 12-month cycle from its launch date, the commitment follows the staggered rollout rather than locking everything in at once.</span></div>
+      <div class="callout gold" style="margin-top:30px"><span class="tag"><span class="pt">Termos de contrato</span><span class="en">Contract terms</span><span class="es">Términos del contrato</span></span><span class="pt">Contrato de <strong>12 meses por canal, com renovação automática</strong>. Cada canal tem seu próprio ciclo de 12 meses a partir da data de lançamento, o compromisso acompanha a entrada escalonada, não trava tudo de uma vez.</span><span class="en"><strong>12-month contract per channel, with automatic renewal.</strong> Each channel runs its own 12-month cycle from its launch date, the commitment follows the staggered rollout rather than locking everything in at once.</span><span class="es"><strong>Contrato de 12 meses por canal, con renovación automática.</strong> Cada canal tiene su propio ciclo de 12 meses desde su fecha de lanzamiento, el compromiso acompaña la entrada escalonada, no bloquea todo de una vez.</span></div>
 
-      <div class="callout" style="margin-top:18px"><span class="tag"><span class="pt">Salvaguarda do desconto</span><span class="en">Discount safeguard</span></span><span class="pt">O preço de <strong>US$ 2.000/canal é condicionado ao compromisso com os 4 canais</strong>, ainda que a ativação seja escalonada. Cláusula sugerida: se a TIS reduzir o escopo (não ativar os canais seguintes), os canais já ativos migram para a tabela avulsa de US$ 3.000/mês, para o desconto de pacote não ser capturado com um único canal.</span><span class="en">The <strong>US$2,000/channel price is conditioned on committing to all 4 channels</strong>, even with staggered activation. Suggested clause: if TIS reduces scope (doesn't activate the next channels), the already-active channels migrate to the single rate of US$3,000/mo, so the package discount can't be captured with a single channel.</span></div>
+      <div class="callout" style="margin-top:18px"><span class="tag"><span class="pt">Salvaguarda do desconto</span><span class="en">Discount safeguard</span><span class="es">Salvaguarda del descuento</span></span><span class="pt">O preço de <strong>US$ 2.000/canal é condicionado ao compromisso com os 4 canais</strong>, ainda que a ativação seja escalonada. Cláusula sugerida: se a TIS reduzir o escopo (não ativar os canais seguintes), os canais já ativos migram para a tabela avulsa de US$ 3.000/mês, para o desconto de pacote não ser capturado com um único canal.</span><span class="en">The <strong>US$2,000/channel price is conditioned on committing to all 4 channels</strong>, even with staggered activation. Suggested clause: if TIS reduces scope (doesn't activate the next channels), the already-active channels migrate to the single rate of US$3,000/mo, so the package discount can't be captured with a single channel.</span><span class="es">El <strong>precio de US$ 2.000/canal está condicionado al compromiso con los 4 canales</strong>, aunque la activación sea escalonada. Cláusula sugerida: si TIS reduce el alcance (no activa los canales siguientes), los canales ya activos migran a la tarifa individual de US$ 3.000/mes, para que el descuento de paquete no se capture con un solo canal.</span></div>
     </div>
   </section>
 
   <!-- 09 NEXT STEPS -->
   <section class="block" id="steps">
     <div class="wrap reveal">
-      <div class="sec-head"><span class="sec-num">09</span><div><h2 class="sec-title"><span class="pt">Próximos passos</span><span class="en">Next steps</span></h2></div></div>
+      <div class="sec-head"><span class="sec-num">09</span><div><h2 class="sec-title"><span class="pt">Próximos passos</span><span class="en">Next steps</span><span class="es">Próximos pasos</span></h2></div></div>
       <ol class="steps">
-        <li><p><span class="pt"><strong>Confirmar com a TIS</strong> as sinopses dos títulos pequenos marcados como "a confirmar" e se existem temporadas de Pandillas fora da planilha.</span><span class="en"><strong>Confirm with TIS</strong> the synopses of the small titles marked "to confirm", and whether Pandillas seasons exist outside the list.</span></p></li>
-        <li><p><span class="pt"><strong>Teste real de clipagem:</strong> validar quantos cortes bons um episódio de Pandillas e de Expedientes realmente rendem (premissa: 3–7 por episódio).</span><span class="en"><strong>Real clipping test:</strong> validate how many good cuts a Pandillas and an Expedientes episode actually yield (assumption: 3–7 per episode).</span></p></li>
-        <li><p><span class="pt"><strong>Dimensionar a operação</strong> para ~103 peças/semana e cruzar com a capacidade atual das equipes de produção e upload.</span><span class="en"><strong>Size the operation</strong> for ~103 pieces/week and cross-check against current production and upload team capacity.</span></p></li>
-        <li><p><span class="pt"><strong>Adaptar a proposta à TIS</strong> de canal único para a arquitetura de 3 canais (+1 condicional), usando as 145 semanas garantidas como argumento central de compromisso de longo prazo.</span><span class="en"><strong>Reframe the proposal to TIS</strong> from a single channel to the 3-channel architecture (+1 conditional), using the 145 guaranteed weeks as the central long-term commitment argument.</span></p></li>
-        <li><p><span class="pt"><strong>Formalizar a estrutura de preços</strong> (US$ 2.000/canal no pacote de 4 vs. US$ 3.000 avulso), o cronograma de ativação trimestral e a cláusula de salvaguarda do desconto.</span><span class="en"><strong>Formalize the pricing structure</strong> (US$2,000/channel in the 4-channel package vs. US$3,000 single), the quarterly activation schedule, and the discount safeguard clause.</span></p></li>
-        <li><p><span class="pt"><strong>Solicitar à TIS a lista oficial de titularidade dos IPs</strong> para elevar a precisão do diagnóstico de Content ID de ~50% para 100% e liberar a reivindicação dos 741 conteúdos unclaimed (~US$ 98 mil mapeados).</span><span class="en"><strong>Request from TIS the official IP ownership list</strong> to raise Content ID precision from ~50% to 100% and unlock claiming of the 741 unclaimed contents (~US$98K mapped).</span></p></li>
-        <li><p><span class="pt"><strong>Confirmar o escopo real da biblioteca:</strong> o diagnóstico localizou IPs fora da planilha de 47 títulos (ex.: Motel Tiempo Final, Tiempo Final), verificar se entram no acordo.</span><span class="en"><strong>Confirm the real library scope:</strong> the diagnostic found IPs outside the 47-title list (e.g. Motel Tiempo Final, Tiempo Final), check whether they enter the deal.</span></p></li>
+        <li><p><span class="pt"><strong>Confirmar com a TIS</strong> as sinopses dos títulos pequenos marcados como "a confirmar" e se existem temporadas de Pandillas fora da planilha.</span><span class="en"><strong>Confirm with TIS</strong> the synopses of the small titles marked "to confirm", and whether Pandillas seasons exist outside the list.</span><span class="es"><strong>Confirmar con TIS</strong> las sinopsis de los títulos pequeños marcados como "a confirmar", y si existen temporadas de Pandillas fuera de la lista.</span></p></li>
+        <li><p><span class="pt"><strong>Teste real de clipagem:</strong> validar quantos cortes bons um episódio de Pandillas e de Expedientes realmente rendem (premissa: 3–7 por episódio).</span><span class="en"><strong>Real clipping test:</strong> validate how many good cuts a Pandillas and an Expedientes episode actually yield (assumption: 3–7 per episode).</span><span class="es"><strong>Prueba real de clipping:</strong> validar cuántos cortes buenos rinde realmente un episodio de Pandillas y uno de Expedientes (premisa: 3–7 por episodio).</span></p></li>
+        <li><p><span class="pt"><strong>Dimensionar a operação</strong> para ~103 peças/semana e cruzar com a capacidade atual das equipes de produção e upload.</span><span class="en"><strong>Size the operation</strong> for ~103 pieces/week and cross-check against current production and upload team capacity.</span><span class="es"><strong>Dimensionar la operación</strong> para ~103 piezas/semana y cruzarla con la capacidad actual de los equipos de producción y upload.</span></p></li>
+        <li><p><span class="pt"><strong>Adaptar a proposta à TIS</strong> de canal único para a arquitetura de 3 canais (+1 condicional), usando as 145 semanas garantidas como argumento central de compromisso de longo prazo.</span><span class="en"><strong>Reframe the proposal to TIS</strong> from a single channel to the 3-channel architecture (+1 conditional), using the 145 guaranteed weeks as the central long-term commitment argument.</span><span class="es"><strong>Adaptar la propuesta a TIS</strong> de canal único a la arquitectura de 3 canales (+1 condicional), usando las 145 semanas garantizadas como argumento central de compromiso a largo plazo.</span></p></li>
+        <li><p><span class="pt"><strong>Formalizar a estrutura de preços</strong> (US$ 2.000/canal no pacote de 4 vs. US$ 3.000 avulso), o cronograma de ativação trimestral e a cláusula de salvaguarda do desconto.</span><span class="en"><strong>Formalize the pricing structure</strong> (US$2,000/channel in the 4-channel package vs. US$3,000 single), the quarterly activation schedule, and the discount safeguard clause.</span><span class="es"><strong>Formalizar la estructura de precios</strong> (US$ 2.000/canal en el paquete de 4 vs. US$ 3.000 individual), el cronograma de activación trimestral y la cláusula de salvaguarda del descuento.</span></p></li>
+        <li><p><span class="pt"><strong>Solicitar à TIS a lista oficial de titularidade dos IPs</strong> para elevar a precisão do diagnóstico de Content ID de ~50% para 100% e liberar a reivindicação dos 741 conteúdos unclaimed (~US$ 98 mil mapeados).</span><span class="en"><strong>Request from TIS the official IP ownership list</strong> to raise Content ID precision from ~50% to 100% and unlock claiming of the 741 unclaimed contents (~US$98K mapped).</span><span class="es"><strong>Solicitar a TIS la lista oficial de titularidad de los IPs</strong> para elevar la precisión del diagnóstico de Content ID de ~50% a 100% y liberar la reivindicación de los 741 contenidos unclaimed (~US$ 98 mil mapeados).</span></p></li>
+        <li><p><span class="pt"><strong>Confirmar o escopo real da biblioteca:</strong> o diagnóstico localizou IPs fora da planilha de 47 títulos (ex.: Motel Tiempo Final, Tiempo Final), verificar se entram no acordo.</span><span class="en"><strong>Confirm the real library scope:</strong> the diagnostic found IPs outside the 47-title list (e.g. Motel Tiempo Final, Tiempo Final), check whether they enter the deal.</span><span class="es"><strong>Confirmar el alcance real de la biblioteca:</strong> el diagnóstico localizó IPs fuera de la lista de 47 títulos (ej.: Motel Tiempo Final, Tiempo Final), verificar si entran en el acuerdo.</span></p></li>
       </ol>
     </div>
   </section>
@@ -840,8 +842,8 @@
   <!-- CTA -->
   <section class="cta" id="cta">
     <div class="wrap">
-      <h2><span class="pt">Prontos quando <em>vocês estiverem.</em></span><span class="en">Ready when <em>you are.</em></span></h2>
-      <p><span class="pt">Uma rede de canais que a TIS pode ver crescer, canal a canal, ao longo de anos de calendário já garantido.</span><span class="en">A network of channels TIS can watch grow, channel by channel, across years of calendar already secured.</span></p>
+      <h2><span class="pt">Prontos quando <em>vocês estiverem.</em></span><span class="en">Ready when <em>you are.</em></span><span class="es">Listos cuando <em>ustedes quieran.</em></span></h2>
+      <p><span class="pt">Uma rede de canais que a TIS pode ver crescer, canal a canal, ao longo de anos de calendário já garantido.</span><span class="en">A network of channels TIS can watch grow, channel by channel, across years of calendar already secured.</span><span class="es">Una red de canales que TIS puede ver crecer, canal a canal, a lo largo de años de calendario ya garantizado.</span></p>
       <a class="cta-btn" href="mailto:joao.souza@emotionstudios.com.br?subject=TIS%20Studios%20x%20One%20Big%20Media">joao.souza@emotionstudios.com.br</a>
     </div>
   </section>
@@ -849,8 +851,8 @@
   <footer>
     <div class="wrap">
       <div class="foot">
-        <div><div class="fl-logo">One Big Media</div><div class="fl-t"><span class="pt">Proposta de portfólio YouTube · TIS Studios · Confidencial</span><span class="en">YouTube portfolio proposal · TIS Studios · Confidential</span></div></div>
-        <div class="fr"><span class="pt">Preparado por One Big Media / Wambit Media · 2026</span><span class="en">Prepared by One Big Media / Wambit Media · 2026</span><br><a href="mailto:joao.souza@emotionstudios.com.br">joao.souza@emotionstudios.com.br</a></div>
+        <div><div class="fl-logo">One Big Media</div><div class="fl-t"><span class="pt">Proposta de portfólio YouTube · TIS Studios · Confidencial</span><span class="en">YouTube portfolio proposal · TIS Studios · Confidential</span><span class="es">Propuesta de portafolio YouTube · TIS Studios · Confidencial</span></div></div>
+        <div class="fr"><span class="pt">Preparado por One Big Media / Wambit Media · 2026</span><span class="en">Prepared by One Big Media / Wambit Media · 2026</span><span class="es">Preparado por One Big Media / Wambit Media · 2026</span><br><a href="mailto:joao.souza@emotionstudios.com.br">joao.souza@emotionstudios.com.br</a></div>
       </div>
       <ul class="refs">
         <li><a href="https://cveintiuno.com/tis-studios-revalida-la-tesis-detras-de-su-regreso-a-la-distribucion/" target="_blank" rel="noopener">TIS Studios revalida su regreso a la distribución, Cveintiuno</a></li>
@@ -869,13 +871,13 @@
 
   /* ── catalog data ── */
   var CATS={
-    casos:{pt:'Casos Reais',en:'True Cases',c:'#f5c518'},
-    novela:{pt:'Novela',en:'Telenovela',c:'#e8b21f'},
-    drama:{pt:'Relacionamento',en:'Relationship',c:'#d98f2a'},
-    accion:{pt:'Ação / Crime',en:'Action / Crime',c:'#c9002b'},
-    paranormal:{pt:'Paranormal',en:'Paranormal',c:'#8b6cf0'},
-    culinaria:{pt:'Culinária',en:'Culinary',c:'#2dd4bf'},
-    comedia:{pt:'Comédia',en:'Comedy',c:'#60a5fa'}
+    casos:{pt:'Casos Reais',en:'True Cases',es:'Casos Reales',c:'#f5c518'},
+    novela:{pt:'Novela',en:'Telenovela',es:'Telenovela',c:'#e8b21f'},
+    drama:{pt:'Relacionamento',en:'Relationship',es:'Relaciones',c:'#d98f2a'},
+    accion:{pt:'Ação / Crime',en:'Action / Crime',es:'Acción / Crimen',c:'#c9002b'},
+    paranormal:{pt:'Paranormal',en:'Paranormal',es:'Paranormal',c:'#8b6cf0'},
+    culinaria:{pt:'Culinária',en:'Culinary',es:'Cocina',c:'#2dd4bf'},
+    comedia:{pt:'Comédia',en:'Comedy',es:'Comedia',c:'#60a5fa'}
   };
   var TITLES=[
     ['casos','Expedientes',679],['casos','Unidad Investigativa',410],['casos','Justicia o Ley',17],['casos','Tabú',14],['casos','Ahora y en la Hora',6],['casos','Crónica de Paz',6],['casos','Adopción',5],['casos','Consecuencias',4],['casos','Los Fantasmas del DAS',1],['casos','Mineros: Enterrados Vivos',1],
@@ -893,7 +895,7 @@
     var d=document.createElement('div');
     d.className='tcard'; d.setAttribute('data-cat',t[0]);
     d.innerHTML='<div class="tc-top"><span class="tc-dot" style="background:'+cat.c+'"></span>'+
-      '<span class="tc-cat"><span class="pt">'+cat.pt+'</span><span class="en">'+cat.en+'</span></span></div>'+
+      '<span class="tc-cat"><span class="pt">'+cat.pt+'</span><span class="en">'+cat.en+'</span><span class="es">'+cat.es+'</span></span></div>'+
       '<div class="tc-name">'+t[1]+'</div>'+
       '<div class="tc-eps"><b>'+t[2]+'</b> eps</div>';
     grid.appendChild(d);
@@ -904,7 +906,8 @@
     var items=TITLES.filter(function(t){return filter==='all'||t[0]===filter;});
     var eps=items.reduce(function(s,t){return s+t[2];},0);
     var epsF=body.dataset.lang==='en'?eps.toLocaleString('en-US'):eps.toLocaleString('de-DE');
-    var w1=body.dataset.lang==='en'?'titles':'títulos', w2=body.dataset.lang==='en'?'episodes':'episódios';
+    var _l=body.dataset.lang;
+    var w1=_l==='en'?'titles':'títulos', w2=_l==='en'?'episodes':(_l==='es'?'episodios':'episódios');
     countEl.textContent=items.length+' '+w1+' · '+epsF+' '+w2;
   }
   var curFilter='all';
@@ -1019,9 +1022,9 @@
     se.style.color=saveY>0?'var(--gold)':'var(--mu)';
     var pos=((n-1)/3)*100;
     slider.style.background='linear-gradient(to right,var(--red) 0%,var(--gold) '+pos+'%,var(--sur) '+pos+'%)';
-    var ins=document.getElementById('calcInsight'),en=body.dataset.lang==='en';
-    if(n===3){ins.classList.remove('hide');ins.innerHTML=en?'💡 Adding the 4th channel <b>drops the monthly total to US$8,000</b>, less than 3 channels at the single rate (US$9,000).':'💡 Adicionar o 4º canal <b>reduz o total mensal para US$ 8.000</b>, menos que 3 canais na tarifa avulsa (US$ 9.000).';}
-    else if(n===4){ins.classList.remove('hide');ins.innerHTML=en?'✓ Full network rate active: <b>US$2,000/channel</b>, saving US$48,000/year vs. the single rate.':'✓ Tarifa de rede ativa: <b>US$ 2.000/canal</b>, economia de US$ 48.000/ano vs. avulso.';}
+    var ins=document.getElementById('calcInsight'),en=body.dataset.lang==='en',es=body.dataset.lang==='es';
+    if(n===3){ins.classList.remove('hide');ins.innerHTML=es?'💡 Añadir el 4.º canal <b>reduce el total mensual a US$ 8.000</b>, menos que 3 canales en la tarifa individual (US$ 9.000).':(en?'💡 Adding the 4th channel <b>drops the monthly total to US$8,000</b>, less than 3 channels at the single rate (US$9,000).':'💡 Adicionar o 4º canal <b>reduz o total mensal para US$ 8.000</b>, menos que 3 canais na tarifa avulsa (US$ 9.000).');}
+    else if(n===4){ins.classList.remove('hide');ins.innerHTML=es?'✓ Tarifa de red activa: <b>US$ 2.000/canal</b>, ahorro de US$ 48.000/año vs. individual.':(en?'✓ Full network rate active: <b>US$2,000/channel</b>, saving US$48,000/year vs. the single rate.':'✓ Tarifa de rede ativa: <b>US$ 2.000/canal</b>, economia de US$ 48.000/ano vs. avulso.');}
     else{ins.classList.add('hide');}
   }
   slider.addEventListener('input',function(){calcUpdate(parseInt(slider.value));});
@@ -1058,7 +1061,7 @@
         if(payback===null && cumRev>=cumInv) payback=m;
       }
       var pe=id('pbPay');
-      if(payback){var mo=en?(payback>1?'months':'month'):(payback>1?'meses':'mês'); pe.textContent=payback+' '+mo; pe.style.color='var(--gold)';}
+      if(payback){var mo=en?(payback>1?'months':'month'):(body.dataset.lang==='es'?(payback>1?'meses':'mes'):(payback>1?'meses':'mês')); pe.textContent=payback+' '+mo; pe.style.color='var(--gold)';}
       else {pe.textContent=en?'>48 months':'>48 meses'; pe.style.color='var(--red2)';}
       id('pbV3').textContent=viewsFmt(V*0.25);
       id('pbV6').textContent=viewsFmt(V*0.5);
